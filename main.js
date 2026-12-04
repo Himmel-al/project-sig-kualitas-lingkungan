@@ -13,7 +13,7 @@ import VectorSource from 'ol/source/Vector';
 import Overlay from 'ol/Overlay';
 import Draw from 'ol/interaction/Draw';
 import { fromLonLat } from 'ol/proj';
-import { Circle as CircleStyle, Fill, RegularShape, Stroke, Style, Text } from 'ol/style';
+import { Fill, Icon, Stroke, Style, Text } from 'ol/style';
 import { booleanIntersects, booleanPointInPolygon } from '@turf/turf';
 import { calculateIKLP, calculateServiceAreas, getHotspotFeatures } from './src/analysis.js';
 import { loadData } from './src/data.js';
@@ -27,21 +27,20 @@ const TYPE_COLORS = {
   Pohon: '#6984a0',
   'Tempat masuk': '#5274c7',
 };
-const TYPE_SYMBOLS = {
-  Blok: '▰',
-  Jalan: '━',
-  Drainase: '●',
-  'Tong sampah': '■',
-  Pohon: '▲',
-  'Tempat masuk': '★',
+const POINT_ICON_PATHS = {
+  Drainase: '<path d="M16 8c-3.1 4.1-5.3 7-5.3 10.1a5.3 5.3 0 0 0 10.6 0C21.3 15 19.1 12.1 16 8Z" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M11 23h10m-8 2.5h6" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.6"/>',
+  'Tong sampah': '<path d="M10 13h12l-1 11h-10l-1-11Zm-1.5-2h15M13 11l.7-2h4.6l.7 2m-5.5 4v6m4-6v6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>',
+  Pohon: '<path d="m16 8-6 8h3l-4 5h5v5h4v-5h5l-4-5h3l-6-8Z" fill="#fff"/>',
+  'Tempat masuk': '<path d="m8 16 8-6 8 6v9h-5v-6h-6v6H8v-9Zm6 9v-6h4v6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>',
 };
+const pointIconCache = new Map();
 const LAYER_DEFINITIONS = [
   { id: 'Blok', label: 'Blok permukiman', icon: '▱', color: TYPE_COLORS.Blok },
-  { id: 'Jalan', label: 'Jalan', icon: TYPE_SYMBOLS.Jalan, color: TYPE_COLORS.Jalan },
-  { id: 'Drainase', label: 'Drainase', icon: TYPE_SYMBOLS.Drainase, color: TYPE_COLORS.Drainase },
-  { id: 'Tong sampah', label: 'Tong sampah', icon: TYPE_SYMBOLS['Tong sampah'], color: TYPE_COLORS['Tong sampah'] },
-  { id: 'Pohon', label: 'Pohon', icon: TYPE_SYMBOLS.Pohon, color: TYPE_COLORS.Pohon },
-  { id: 'Tempat masuk', label: 'Tempat masuk', icon: TYPE_SYMBOLS['Tempat masuk'], color: TYPE_COLORS['Tempat masuk'] },
+  { id: 'Jalan', label: 'Jalan', icon: '━', color: TYPE_COLORS.Jalan },
+  { id: 'Drainase', label: 'Drainase', icon: '●', color: TYPE_COLORS.Drainase },
+  { id: 'Tong sampah', label: 'Tong sampah', icon: '■', color: TYPE_COLORS['Tong sampah'] },
+  { id: 'Pohon', label: 'Pohon', icon: '▲', color: TYPE_COLORS.Pohon },
+  { id: 'Tempat masuk', label: 'Tempat masuk', icon: '★', color: TYPE_COLORS['Tempat masuk'] },
   { id: 'IKLP', label: 'Kelas hasil IKLP', icon: '◉', color: '#237b5c' },
   { id: 'Cakupan', label: 'Buffer layanan sampah', icon: '◌', color: '#42a9aa' },
   { id: 'Rekomendasi', label: 'Area rekomendasi', icon: '▧', color: '#d6883d' },
@@ -87,23 +86,30 @@ function getLayerFeatureColor(feature) {
   return '#6984a0';
 }
 
-function getPointStyle(feature, resolution) {
+function pointIconSvg(type, color) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="38" viewBox="0 0 32 38"><path d="M16 1.5C8 1.5 1.5 8 1.5 16c0 10 14.5 20.5 14.5 20.5S30.5 26 30.5 16C30.5 8 24 1.5 16 1.5Z" fill="${color}" stroke="#fff" stroke-width="1.5"/>${POINT_ICON_PATHS[type]}</svg>`;
+}
+
+function getPointIconSource(type, color) {
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(pointIconSvg(type, color))}`;
+}
+
+function pointIconMarkup(type, color, className) {
+  return `<img class="${className}" src="${getPointIconSource(type, color)}" alt="" aria-hidden="true">`;
+}
+
+function getPointStyle(feature) {
   const type = feature.get('jenis');
-  const radius = Math.max(4, Math.min(10, 7.5 - Math.log2(Math.max(resolution, 1) / 2) * 0.65));
   const color = getLayerFeatureColor(feature);
-  const outline = new Stroke({ color: '#ffffff', width: 1.8 });
-  let image;
-  if (type === 'Drainase') {
-    image = new CircleStyle({ radius, fill: new Fill({ color }), stroke: outline });
-  } else if (type === 'Tong sampah') {
-    image = new RegularShape({ points: 4, radius: radius + 1, angle: Math.PI / 4, fill: new Fill({ color }), stroke: outline });
-  } else if (type === 'Pohon') {
-    image = new RegularShape({ points: 3, radius: radius + 1.5, angle: 0, fill: new Fill({ color }), stroke: outline });
-  } else {
-    image = new RegularShape({
-      points: 5, radius: radius + 2, radius2: radius * 0.48, angle: 0,
-      fill: new Fill({ color: '#5274c7' }), stroke: outline,
+  const key = `${type}|${color}`;
+  let image = pointIconCache.get(key);
+  if (!image) {
+    image = new Icon({
+      src: getPointIconSource(type, color),
+      anchor: [0.5, 1],
+      scale: 0.85,
     });
+    pointIconCache.set(key, image);
   }
   const isHighPriority = feature.get('prioritas_tinggi') === true;
   return new Style({
@@ -156,7 +162,7 @@ function createLayers() {
         const color = feature.get('kondisi') === 'Buruk' ? '#cf4d45' : '#23875e';
         return new Style({ stroke: new Stroke({ color, width: 4, lineCap: 'round', lineJoin: 'round' }) });
       }
-      return getPointStyle(feature, resolution);
+      return getPointStyle(feature);
     }, type === 'Blok' ? 3 : type === 'Jalan' ? 5 : 6);
     layers.push(layer);
   }
@@ -227,7 +233,7 @@ function updateLayerVisibility() {
       state.layers[type].setStyle((feature, resolution) => (
         isFeatureFiltered(feature) ? null : type === 'Jalan'
           ? new Style({ stroke: new Stroke({ color: feature.get('kondisi') === 'Buruk' ? '#cf4d45' : '#23875e', width: 4, lineCap: 'round' }) })
-          : getPointStyle(feature, resolution)
+          : getPointStyle(feature)
       ));
     }
   }
@@ -267,8 +273,12 @@ function updateLegend() {
     if (item.id === 'Hotspot') return '<div class="legend-row"><span class="hotspot-key"></span><span>Kepadatan kondisi buruk</span></div>';
     if (item.id === 'Blok') return `<div class="legend-row"><i class="legend-line" style="--legend-color:${item.color}"></i><span>Batas blok · ${LAYER_DEFAULTS.Blok ? 'nama blok' : ''}</span></div>`;
     if (item.id === 'Jalan') return '<div class="legend-row"><i class="legend-line" style="--legend-color:#23875e"></i><span>Jalan baik <i class="legend-line legend-road-bad"></i> buruk</span></div>';
-    if (item.id === 'Pohon' || item.id === 'Tempat masuk') {
-      return `<div class="legend-row"><i class="legend-point" style="--legend-color:${item.color}">${item.icon}</i><span>${item.label} · tanpa data kondisi</span></div>`;
+    if (POINT_ICON_PATHS[item.id]) {
+      const conditionLabel = item.id === 'Pohon' || item.id === 'Tempat masuk'
+        ? ' · tanpa data kondisi' : ' · ';
+      const status = item.id === 'Pohon' || item.id === 'Tempat masuk'
+        ? '' : '<i class="legend-condition-good"></i> Baik <i class="legend-condition-bad"></i> Buruk';
+      return `<div class="legend-row">${pointIconMarkup(item.id, item.color, 'legend-icon')}<span>${item.label}${conditionLabel}${status}</span></div>`;
     }
     return `<div class="legend-row"><i class="legend-point" style="--legend-color:${item.color}">${item.icon}</i><span>${item.label} · <i class="legend-condition-good"></i> Baik <i class="legend-condition-bad"></i> Buruk</span></div>`;
   }).join('') || '<p class="empty-legend">Aktifkan lapisan untuk melihat legenda.</p>';
@@ -278,7 +288,9 @@ function renderLayerControls() {
   byId('layer-controls').innerHTML = LAYER_DEFINITIONS.map((item) => `
     <label class="layer-option">
       <input type="checkbox" data-layer="${safeText(item.id)}" ${state.layerVisibility[item.id] ? 'checked' : ''}>
-      <span class="layer-symbol" style="--layer-color:${item.color}">${item.icon}</span>
+      ${POINT_ICON_PATHS[item.id]
+    ? pointIconMarkup(item.id, item.color, 'layer-icon')
+    : `<span class="layer-symbol" style="--layer-color:${item.color}">${item.icon}</span>`}
       <span class="layer-name">${item.label}</span>
       <span class="layer-check" aria-hidden="true">✓</span>
     </label>`).join('');
@@ -370,11 +382,16 @@ function createMap() {
 
 function renderPopup(feature) {
   const props = feature.getProperties();
-  const fields = Object.entries(props).filter(([key]) => key !== 'geometry');
+  const fields = Object.entries(props).filter(([key]) => key !== 'geometry' && key !== 'photo');
   const name = feature.get('nama') || feature.get('jenis') || 'Fitur peta';
+  const photo = feature.get('photo');
+  const photoMarkup = photo
+    ? `<img class="popup-photo" src="${safeText(`${import.meta.env.BASE_URL}${photo}`)}" alt="Foto ${safeText(name)}" loading="lazy" decoding="async">`
+    : '';
   byId('popup-content').innerHTML = `
     <div class="popup-eyebrow">${safeText(feature.get('jenis'))}</div>
     <h3>${safeText(name)}</h3>
+    ${photoMarkup}
     <dl>${fields.map(([key, value]) => `<div><dt>${safeText(key.replaceAll('_', ' '))}</dt><dd>${safeText(value)}</dd></div>`).join('')}</dl>`;
 }
 

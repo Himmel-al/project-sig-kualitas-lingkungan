@@ -23,6 +23,7 @@ Konfigurasi Vite memakai `base: '/Project-SIG-Kualitas-Lingkungan/'` agar aset h
 - Rute `#home`, `#peta`, `#analisis`, dan `#tentang`; halaman Home ditampilkan pertama.
 - Basemap OpenStreetMap dan Esri World Imagery.
 - Layer vektor terpisah untuk Blok, Jalan, Drainase, Tong sampah, Pohon, dan Tempat masuk, beserta layer IKLP, cakupan, rekomendasi, dan hotspot.
+- Simbol peta memakai ikon gambar sesuai jenis fasilitas; klik fitur untuk melihat detail dan foto lapangan jika tersedia. Foto dari KMZ disimpan sebagai gambar terkompresi di `public/photos`.
 - Filter kondisi dan blok, legenda dinamis, popup atribut, query blok / gambar poligon, dan penghitung fitur.
 - Weighted overlay empat bobot (sampah 0,30; drainase 0,30; jalan 0,25; pohon 0,15). Bobot dinormalisasi otomatis. Indikator sampah yang diberi bobot 0,30 merupakan rata-rata % tong sampah baik dan cakupan layanan blok; tabel menampilkan kedua nilai mentahnya. Kerapatan pohon diskalakan terhadap blok berkepadatan tertinggi.
 - Buffer layanan memakai tong sampah berkondisi Baik. Luas dihitung Turf.js dalam satuan meter geodesik; cakupan berpotongan dengan geometri blok, bukan hanya hubungan titik-di-dalam-poligon. Titik fasilitas dikelompokkan menurut atribut blok survei yang tersedia karena sebagian besar berada di luar blok.
