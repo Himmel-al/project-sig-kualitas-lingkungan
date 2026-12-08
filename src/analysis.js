@@ -7,7 +7,7 @@ import {
   union,
 } from '@turf/turf';
 
-const TYPES = ['Blok', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk'];
+const TYPES = ['Blok', 'Kawasan', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk'];
 const DEFAULT_WEIGHTS = { trash: 0.3, drain: 0.3, road: 0.25, tree: 0.15 };
 
 function assignedFeatures(features, type, blockName) {
@@ -16,6 +16,15 @@ function assignedFeatures(features, type, blockName) {
 
 function normalizedRatio(good, total) {
   return total ? good / total : 0;
+}
+
+function conditionRatio(features) {
+  const observed = features.filter((feature) => ['Baik', 'Buruk'].includes(feature.properties.kondisi));
+  if (!observed.length) return null;
+  return normalizedRatio(
+    observed.filter((feature) => feature.properties.kondisi === 'Baik').length,
+    observed.length,
+  );
 }
 
 function classify(score) {
@@ -28,10 +37,7 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
   const features = data.features;
   const blocks = features.filter((feature) => feature.properties.jenis === 'Blok');
   const allRoads = features.filter((feature) => feature.properties.jenis === 'Jalan');
-  const overallRoadScore = normalizedRatio(
-    allRoads.filter((feature) => feature.properties.kondisi === 'Baik').length,
-    allRoads.length,
-  );
+  const overallRoadScore = conditionRatio(allRoads) ?? 0;
   const rawRows = blocks.map((block) => {
     const name = block.properties.nama;
     const trash = assignedFeatures(features, 'Tong sampah', name);
@@ -59,13 +65,11 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
       name,
       block,
       areaHa: blockArea / 10000,
-      trash: normalizedRatio(goodBins.length, trash.length),
+      trash: conditionRatio(trash) ?? 0,
       coverage: blockArea ? Math.min(1, servedArea / blockArea) : 0,
-      drain: normalizedRatio(drains.filter((feature) => feature.properties.kondisi === 'Baik').length, drains.length),
+      drain: conditionRatio(drains) ?? 0,
       treeDensity: blockArea ? trees.length / (blockArea / 10000) : 0,
-      road: roads.length
-        ? normalizedRatio(roads.filter((feature) => feature.properties.kondisi === 'Baik').length, roads.length)
-        : overallRoadScore,
+      road: conditionRatio(roads) ?? overallRoadScore,
     };
   });
 
@@ -131,14 +135,18 @@ export function getHotspotFeatures(data) {
     ['Drainase', 'Tong sampah'].includes(feature.properties.jenis) && feature.properties.kondisi === 'Buruk'
   ));
   const drains = candidates.filter((feature) => feature.properties.jenis === 'Drainase');
-  const meanElevation = drains.length
-    ? drains.reduce((sum, feature) => sum + Number(feature.properties.elevasi_m || 0), 0) / drains.length
+  const drainsWithElevation = drains.filter((feature) => (
+    feature.properties.elevasi_m !== null && Number.isFinite(Number(feature.properties.elevasi_m))
+  ));
+  const meanElevation = drainsWithElevation.length
+    ? drainsWithElevation.reduce((sum, feature) => sum + Number(feature.properties.elevasi_m), 0) / drainsWithElevation.length
     : null;
   return candidates.map((feature) => ({
     ...feature,
     properties: {
       ...feature.properties,
       prioritas_tinggi: feature.properties.jenis === 'Drainase' && meanElevation !== null
+        && feature.properties.elevasi_m !== null && Number.isFinite(Number(feature.properties.elevasi_m))
         && Number(feature.properties.elevasi_m) < meanElevation,
     },
   }));

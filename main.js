@@ -18,9 +18,10 @@ import { booleanIntersects, booleanPointInPolygon } from '@turf/turf';
 import { calculateIKLP, calculateServiceAreas, getHotspotFeatures } from './src/analysis.js';
 import { loadData } from './src/data.js';
 
-const TYPES = ['Blok', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk'];
+const TYPES = ['Blok', 'Kawasan', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk'];
 const TYPE_COLORS = {
   Blok: '#739087',
+  Kawasan: '#8562a8',
   Jalan: '#23a36d',
   Drainase: '#d94c43',
   'Tong sampah': '#d49b37',
@@ -36,6 +37,7 @@ const POINT_ICON_PATHS = {
 const pointIconCache = new Map();
 const LAYER_DEFINITIONS = [
   { id: 'Blok', label: 'Blok permukiman', icon: '▱', color: TYPE_COLORS.Blok },
+  { id: 'Kawasan', label: 'Batas kawasan', icon: '⬡', color: TYPE_COLORS.Kawasan },
   { id: 'Jalan', label: 'Jalan', icon: '━', color: TYPE_COLORS.Jalan },
   { id: 'Drainase', label: 'Drainase', icon: '●', color: TYPE_COLORS.Drainase },
   { id: 'Tong sampah', label: 'Tong sampah', icon: '■', color: TYPE_COLORS['Tong sampah'] },
@@ -47,7 +49,7 @@ const LAYER_DEFINITIONS = [
   { id: 'Hotspot', label: 'Hotspot kondisi buruk', icon: '✳', color: '#c84242' },
 ];
 const LAYER_DEFAULTS = {
-  Blok: true, Jalan: true, Drainase: true, 'Tong sampah': true, Pohon: true,
+  Blok: true, Kawasan: true, Jalan: true, Drainase: true, 'Tong sampah': true, Pohon: true,
   'Tempat masuk': true, IKLP: false, Cakupan: false, Rekomendasi: false, Hotspot: false,
 };
 const geojsonFormat = new GeoJSON();
@@ -63,6 +65,7 @@ const state = {
   drawInteraction: null,
   activeBasemap: 'osm',
   route: 'home',
+  didFitSurveyExtent: false,
 };
 
 const byId = (id) => document.getElementById(id);
@@ -141,6 +144,18 @@ function blockStyle(feature, analyzed = false) {
   });
 }
 
+function roadStyle(feature) {
+  const condition = feature.get('kondisi');
+  const color = condition === 'Baik' ? '#23875e' : condition === 'Buruk' ? '#cf4d45' : '#78847f';
+  return new Style({ stroke: new Stroke({ color, width: 4, lineCap: 'round', lineJoin: 'round' }) });
+}
+
+function kawasanStyle() {
+  return new Style({
+    stroke: new Stroke({ color: TYPE_COLORS.Kawasan, width: 2, lineDash: [8, 5] }),
+  });
+}
+
 function createLayers() {
   const makeVector = (key, features, style, zIndex) => {
     const source = new VectorSource({ features });
@@ -158,12 +173,10 @@ function createLayers() {
     const features = vectorFeatures.filter((feature) => feature.get('jenis') === type);
     const layer = makeVector(type, features, (feature, resolution) => {
       if (type === 'Blok') return blockStyle(feature, false);
-      if (type === 'Jalan') {
-        const color = feature.get('kondisi') === 'Buruk' ? '#cf4d45' : '#23875e';
-        return new Style({ stroke: new Stroke({ color, width: 4, lineCap: 'round', lineJoin: 'round' }) });
-      }
+      if (type === 'Kawasan') return kawasanStyle();
+      if (type === 'Jalan') return roadStyle(feature);
       return getPointStyle(feature);
-    }, type === 'Blok' ? 3 : type === 'Jalan' ? 5 : 6);
+    }, type === 'Blok' ? 3 : type === 'Kawasan' ? 4 : type === 'Jalan' ? 5 : 6);
     layers.push(layer);
   }
 
@@ -221,7 +234,7 @@ function isFeatureFiltered(feature) {
   const condition = byId('condition-filter').value;
   const block = byId('block-filter').value;
   const featureCondition = feature.get('kondisi');
-  if (condition !== 'Semua' && featureCondition !== condition) return true;
+  if (type !== 'Kawasan' && condition !== 'Semua' && featureCondition !== condition) return true;
   if (block !== 'Semua' && feature.get('blok') !== block && feature.get('nama') !== block) return true;
   return !TYPES.includes(type);
 }
@@ -232,7 +245,9 @@ function updateLayerVisibility() {
     if (type !== 'Blok') {
       state.layers[type].setStyle((feature, resolution) => (
         isFeatureFiltered(feature) ? null : type === 'Jalan'
-          ? new Style({ stroke: new Stroke({ color: feature.get('kondisi') === 'Buruk' ? '#cf4d45' : '#23875e', width: 4, lineCap: 'round' }) })
+          ? roadStyle(feature)
+          : type === 'Kawasan'
+            ? kawasanStyle(feature)
           : getPointStyle(feature)
       ));
     }
@@ -272,7 +287,8 @@ function updateLegend() {
     if (item.id === 'Rekomendasi') return `<div class="legend-row"><i class="legend-area" style="--legend-color:${item.color}"></i><span>Area belum terlayani</span></div>`;
     if (item.id === 'Hotspot') return '<div class="legend-row"><span class="hotspot-key"></span><span>Kepadatan kondisi buruk</span></div>';
     if (item.id === 'Blok') return `<div class="legend-row"><i class="legend-line" style="--legend-color:${item.color}"></i><span>Batas blok · ${LAYER_DEFAULTS.Blok ? 'nama blok' : ''}</span></div>`;
-    if (item.id === 'Jalan') return '<div class="legend-row"><i class="legend-line" style="--legend-color:#23875e"></i><span>Jalan baik <i class="legend-line legend-road-bad"></i> buruk</span></div>';
+    if (item.id === 'Kawasan') return `<div class="legend-row"><i class="legend-line" style="--legend-color:${item.color}"></i><span>Batas luar perumahan · tidak masuk IKLP</span></div>`;
+    if (item.id === 'Jalan') return '<div class="legend-row"><i class="legend-line" style="--legend-color:#23875e"></i><span>Baik <i class="legend-line legend-road-bad"></i> buruk <i class="legend-line legend-road-unknown"></i> tanpa status</span></div>';
     if (POINT_ICON_PATHS[item.id]) {
       const conditionLabel = item.id === 'Pohon' || item.id === 'Tempat masuk'
         ? ' · tanpa data kondisi' : ' · ';
@@ -343,7 +359,7 @@ function createMap() {
   state.map = new Map({
     target: 'map',
     layers: [osmLayer, satelliteLayer, ...layers],
-    view: new View({ center: fromLonLat([101.4705, 0.5365]), zoom: 17.5, minZoom: 14, maxZoom: 20 }),
+    view: new View({ center: fromLonLat([101.4705, 0.5365]), zoom: 17.5, minZoom: 10, maxZoom: 20 }),
     controls: undefined,
   });
   state.layers.BaseOSM = osmLayer;
@@ -382,11 +398,11 @@ function createMap() {
 
 function renderPopup(feature) {
   const props = feature.getProperties();
-  const fields = Object.entries(props).filter(([key]) => key !== 'geometry' && key !== 'photo');
+  const fields = Object.entries(props).filter(([key]) => key !== 'geometry' && key !== 'photo' && key !== 'photos');
   const name = feature.get('nama') || feature.get('jenis') || 'Fitur peta';
-  const photo = feature.get('photo');
-  const photoMarkup = photo
-    ? `<img class="popup-photo" src="${safeText(`${import.meta.env.BASE_URL}${photo}`)}" alt="Foto ${safeText(name)}" loading="lazy" decoding="async">`
+  const photos = feature.get('photos') || (feature.get('photo') ? [feature.get('photo')] : []);
+  const photoMarkup = photos.length
+    ? `<div class="popup-photo-gallery">${photos.map((photo) => `<img class="popup-photo" src="${safeText(`${import.meta.env.BASE_URL}${photo}`)}" alt="Foto ${safeText(name)}" loading="lazy" decoding="async">`).join('')}</div>`
     : '';
   byId('popup-content').innerHTML = `
     <div class="popup-eyebrow">${safeText(feature.get('jenis'))}</div>
@@ -584,7 +600,16 @@ function setRoute() {
   document.body.classList.toggle('map-open', route === 'peta' || route === 'analisis');
   if (route === 'analisis' && state.map && state.ranking.length === 0) runIKLP(true);
   if (route === 'peta' || route === 'analisis') {
-    requestAnimationFrame(() => state.map && state.map.updateSize());
+    requestAnimationFrame(() => {
+      if (!state.map) return;
+      state.map.updateSize();
+      if (state.didFitSurveyExtent) return;
+      const extent = state.sources.Blok.getExtent();
+      if (extent.every(Number.isFinite)) {
+        state.map.getView().fit(extent, { padding: [70, 80, 70, 80], maxZoom: 14, duration: 500 });
+        state.didFitSurveyExtent = true;
+      }
+    });
   }
   if (route !== 'peta' && route !== 'analisis' && state.drawInteraction) {
     state.map.removeInteraction(state.drawInteraction);

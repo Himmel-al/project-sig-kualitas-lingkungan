@@ -1,4 +1,5 @@
 import dataGeoJSON from '../data/data_kualitas_lingkungan.json';
+import kmlGeoJSON from '../data/data_kml_survey.json';
 
 const photoByFeature = {
   'Blok|Blok B': 'photos/photo-01.jpg',
@@ -44,12 +45,17 @@ const photoByFeature = {
 };
 
 export async function loadData() {
+  const existingFeatures = dataGeoJSON.features.map((feature) => {
+    const { jenis, nama } = feature.properties;
+    const photo = photoByFeature[`${jenis}|${nama}`];
+    return {
+      ...feature,
+      properties: photo ? { ...feature.properties, photo } : feature.properties,
+    };
+  });
+
   return {
     ...dataGeoJSON,
-    features: dataGeoJSON.features.map((feature) => {
-      const { jenis, nama } = feature.properties;
-      const photo = photoByFeature[`${jenis}|${nama}`];
-      return photo ? { ...feature, properties: { ...feature.properties, photo } } : feature;
-    }),
+    features: [...existingFeatures, ...kmlGeoJSON.features],
   };
 }

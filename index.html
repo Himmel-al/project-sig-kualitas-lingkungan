@@ -47,8 +47,8 @@
         </div>
 
         <div class="stats-strip">
-          <div><strong id="total-features">46</strong><span>FITUR SURVEI</span></div>
-          <div><strong id="total-blocks">5</strong><span>BLOK PERMUKIMAN</span></div>
+          <div><strong id="total-features">0</strong><span>FITUR SURVEI</span></div>
+          <div><strong id="total-blocks">0</strong><span>BLOK PERMUKIMAN</span></div>
           <div><strong>4</strong><span>INDIKATOR IKLP</span></div>
           <div class="stats-note"><span class="status-pulse"></span> Data survei terpetakan <span class="stats-divider">|</span> EPSG:4326</div>
         </div>
@@ -60,7 +60,7 @@
         <div class="intro-grid">
           <article class="info-card"><span class="card-index">01 / LATAR BELAKANG</span><h3>Kualitas hidup ada di sekitar kita</h3><p>Drainase, pengelolaan sampah, akses jalan, dan ruang hijau sehari-hari membentuk kualitas lingkungan permukiman. WebGIS ini menyajikan survei lapangan dalam konteks lokasi yang mudah dipahami.</p></article>
           <article class="info-card"><span class="card-index">02 / TUJUAN</span><h3>Menemukan area yang perlu perhatian</h3><p>Menggambarkan sebaran fasilitas dan kondisinya, membandingkan kualitas antarblok, serta mendukung penentuan prioritas perbaikan berbasis lokasi.</p></article>
-          <article class="info-card"><span class="card-index">03 / SUMBER DATA</span><h3>46 fitur, satu kawasan studi</h3><div id="home-data-summary" class="data-summary"></div></article>
+          <article class="info-card"><span class="card-index">03 / SUMBER DATA</span><h3>GeoJSON & KML terintegrasi</h3><div id="home-data-summary" class="data-summary"></div></article>
         </div>
 
         <div class="method-band">
@@ -86,7 +86,7 @@
           <aside class="map-sidebar" aria-label="Kontrol peta">
             <div class="sidebar-head"><div><span class="eyebrow">KONTROL PETA</span><h2>Jelajahi data</h2></div><button id="sidebar-toggle" class="mobile-close" type="button" aria-label="Tutup panel">×</button></div>
             <div class="side-section">
-              <h3>Lapisan data <span class="section-count">10</span></h3>
+              <h3>Lapisan data <span class="section-count">11</span></h3>
               <div id="layer-controls" class="layer-controls"></div>
               <p class="side-hint">Aktifkan lapisan untuk melihat data di peta.</p>
             </div>
@@ -96,7 +96,7 @@
               <select id="condition-filter"><option value="Semua">Semua kondisi</option><option value="Baik">Baik</option><option value="Buruk">Buruk</option></select>
               <label class="field-label" for="block-filter">Blok permukiman</label>
               <select id="block-filter"><option value="Semua">Semua blok</option></select>
-              <div class="feature-counter"><span>Fitur ditampilkan</span><strong id="visible-count">0 / 46</strong></div>
+              <div class="feature-counter"><span>Fitur ditampilkan</span><strong id="visible-count">0</strong></div>
             </div>
             <div class="side-section legend-section"><h3>Legenda</h3><div id="legend-content"></div></div>
             <div class="sidebar-foot"><span class="status-pulse"></span> Sumber: survei lapangan <span>·</span> Pekanbaru</div>
@@ -138,7 +138,7 @@
           <div class="analysis-results">
             <div class="ranking-card"><div class="results-title"><div><p class="eyebrow">HASIL ANALISIS</p><h2>Indeks per blok</h2></div><span class="class-key"><i class="class-high"></i>Tinggi <i class="class-mid"></i>Sedang <i class="class-low"></i>Rendah</span></div>
               <div class="table-wrap"><table><thead><tr><th>PERINGKAT · BLOK</th><th>SAMPAH<br>BAIK</th><th>CAKUPAN</th><th>DRAINASE</th><th>POHON</th><th>JALAN</th><th>IKLP</th></tr></thead><tbody id="ranking-body"></tbody></table></div>
-              <p class="table-note">Nilai indikator 0–1. Bobot sampah 0,30 dibagi setara antara persentase tong sampah baik dan cakupan layanan. Jalan seluruhnya berkondisi Baik sehingga tidak membedakan antarblok.</p>
+              <p class="table-note">Nilai indikator 0–1. Bobot sampah 0,30 dibagi setara antara persentase tong sampah baik dan cakupan layanan. Jalur KML/ZIP tanpa status tidak dianggap buruk; blok tanpa status jalan memakai rasio dari kondisi jalan yang tersedia.</p>
             </div>
             <div class="analysis-bottom-grid"><article class="insight-card"><p class="eyebrow">KESIMPULAN OTOMATIS</p><div id="conclusion-content"><p>Jalankan perhitungan IKLP untuk melihat ringkasan hasil dan rekomendasi.</p></div></article>
               <article class="insight-card"><p class="eyebrow">AREA BELUM TERLAYANI</p><div id="coverage-content"><p>Jalankan analisis buffer untuk menghitung luas blok yang belum terjangkau tong sampah baik.</p></div></article></div>

@@ -22,18 +22,20 @@ Konfigurasi Vite memakai `base: '/Project-SIG-Kualitas-Lingkungan/'` agar aset h
 
 - Rute `#home`, `#peta`, `#analisis`, dan `#tentang`; halaman Home ditampilkan pertama.
 - Basemap OpenStreetMap dan Esri World Imagery.
-- Layer vektor terpisah untuk Blok, Jalan, Drainase, Tong sampah, Pohon, dan Tempat masuk, beserta layer IKLP, cakupan, rekomendasi, dan hotspot.
-- Simbol peta memakai ikon gambar sesuai jenis fasilitas; klik fitur untuk melihat detail dan foto lapangan jika tersedia. Foto dari KMZ disimpan sebagai gambar terkompresi di `public/photos`.
+- Layer vektor terpisah untuk Blok, Kawasan, Jalan, Drainase, Tong sampah, Pohon, dan Tempat masuk, beserta layer IKLP, cakupan, rekomendasi, dan hotspot.
+- Simbol peta memakai ikon gambar sesuai jenis fasilitas; klik fitur untuk melihat detail dan foto lapangan jika tersedia. Foto yang sudah tersedia disimpan di `public/photos`; foto yang hanya direferensikan di arsip tambahan tidak disalin.
 - Filter kondisi dan blok, legenda dinamis, popup atribut, query blok / gambar poligon, dan penghitung fitur.
 - Weighted overlay empat bobot (sampah 0,30; drainase 0,30; jalan 0,25; pohon 0,15). Bobot dinormalisasi otomatis. Indikator sampah yang diberi bobot 0,30 merupakan rata-rata % tong sampah baik dan cakupan layanan blok; tabel menampilkan kedua nilai mentahnya. Kerapatan pohon diskalakan terhadap blok berkepadatan tertinggi.
-- Buffer layanan memakai tong sampah berkondisi Baik. Luas dihitung Turf.js dalam satuan meter geodesik; cakupan berpotongan dengan geometri blok, bukan hanya hubungan titik-di-dalam-poligon. Titik fasilitas dikelompokkan menurut atribut blok survei yang tersedia karena sebagian besar berada di luar blok.
+- Buffer layanan memakai tong sampah berkondisi Baik. Luas dihitung Turf.js dalam satuan meter geodesik; cakupan berpotongan dengan geometri blok, bukan hanya hubungan titik-di-dalam-poligon. Titik fasilitas memakai atribut blok yang tersedia; titik Jondul Lama ditautkan ke blok yang memuatnya atau, bila di luar poligon, ke blok terdekat.
 - Hotspot memakai titik drainase dan tong sampah buruk. Drainase buruk di elevasi di bawah rata-rata drainase diberi penanda prioritas tinggi.
 
 Jika seluruh jalan tidak memiliki atribut blok atau seluruhnya berstatus Baik, skor jalan yang sama diterapkan ke setiap blok; indikator tersebut memang tidak membedakan blok.
 
 ## Sumber data dan penggantian ke API
 
-`src/data.js` mengisolasi pembacaan data. Saat ini `loadData()` mengembalikan import `data/data_kualitas_lingkungan.json`. Untuk API, ganti isi fungsi itu dengan pengambilan GeoJSON dari endpoint yang dikelola sendiri dan tetap kembalikan struktur `FeatureCollection` EPSG:4326. Koordinat serta skema properti perlu tetap mengikuti data saat ini (`jenis`, `nama`, `blok`, `kondisi`, `skor`, `lokasi_blok`, `elevasi_m`).
+`src/data.js` menggabungkan survei GeoJSON lama dengan `data/data_kml_survey.json`, yang dinormalisasi dari KMZ, GeoJSON ZIP, `lines.zip`, dan `output.zip`. GeoJSON ZIP menggantikan fitur KML yang sama untuk Kembang Sari, Griya Padat Karya 3, dan Umban Sari Permai agar titik tidak terduplikasi; atribut ID/waktu dan geometri jalan yang lebih rinci dipertahankan. Lima poligon blok asli Kuantan Regency digunakan kembali. Enam belas blok Jondul Lama berasal dari `output.zip`; titik surveinya ditautkan ke poligon yang memuatnya atau ke blok terdekat jika berada di luar. Batas luar Jondul tetap menjadi lapisan kawasan. Tiga perumahan lain masing-masing tetap satu blok analisis dari poligon `subarea`, dengan poligon `kawasan` sebagai batas luar non-analisis. Status yang tidak tersedia tetap kosong dan tidak dihitung sebagai kondisi buruk. Foto tertanam atau yang hanya direferensikan di arsip tidak disalin.
+
+Untuk API, ganti sumber di `src/data.js` dengan pengambilan GeoJSON dari endpoint yang dikelola sendiri dan tetap kembalikan struktur `FeatureCollection` EPSG:4326. Koordinat serta skema properti perlu tetap mengikuti data saat ini (`jenis`, `nama`, `blok`, `kondisi`, `skor`, `lokasi_blok`, `elevasi_m`).
 
 ## Skema tabel PostGIS
 
@@ -43,7 +45,7 @@ Contoh skema sederhana: satu tabel untuk semua geometri survei dan CRS tersimpan
 CREATE TABLE survey_feature (
   id           bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   jenis        text NOT NULL CHECK (jenis IN
-                 ('Blok', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk')),
+                 ('Blok', 'Kawasan', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk')),
   nama         text NOT NULL,
   blok         text,
   lokasi_blok  text,
