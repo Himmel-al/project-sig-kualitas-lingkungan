@@ -373,6 +373,9 @@ function createMap() {
     popup.setPosition(undefined);
     byId('feature-popup').hidden = true;
   });
+  byId('feature-panel-close').addEventListener('click', () => {
+    byId('feature-panel').hidden = true;
+  });
 
   state.map.on('singleclick', (event) => {
     let hitFeature;
@@ -383,13 +386,16 @@ function createMap() {
     if (!hitFeature) {
       popup.setPosition(undefined);
       byId('feature-popup').hidden = true;
+      byId('feature-panel').hidden = true;
       return;
     }
     const type = hitFeature.get('jenis');
     if (type === 'Blok') runSpatialQuery(hitFeature.getGeometry());
     if (!type) return;
     renderPopup(hitFeature);
+    renderFeaturePanel(hitFeature);
     byId('feature-popup').hidden = false;
+    byId('feature-panel').hidden = false;
     popup.setPosition(event.coordinate);
   });
   updateLayerVisibility();
@@ -409,6 +415,82 @@ function renderPopup(feature) {
     <h3>${safeText(name)}</h3>
     ${photoMarkup}
     <dl>${fields.map(([key, value]) => `<div><dt>${safeText(key.replaceAll('_', ' '))}</dt><dd>${safeText(value)}</dd></div>`).join('')}</dl>`;
+}
+
+function renderFeaturePanel(feature) {
+  const props = feature.getProperties();
+  const source = props.sumber_data || '';
+  const blockName = props.jenis === 'Blok' || props.jenis === 'Kawasan'
+    ? props.nama
+    : props.blok || props.lokasi_blok || props.nama;
+  const isJondul = /jondul/i.test(`${source} ${props.blok || ''} ${props.nama || ''}`);
+  const normalizeName = (value) => String(value || '').trim().replace(/^perumahan\s+/i, '').toLowerCase();
+  let title = blockName || 'Area survei';
+  let eyebrow = 'RINGKASAN BLOK';
+  let belongsToArea;
+
+  if (isJondul) {
+    title = 'Perumahan Jondul Lama';
+    eyebrow = 'RINGKASAN PERUMAHAN';
+    belongsToArea = (candidate) => /jondul/i.test([
+      candidate.sumber_data, candidate.perumahan, candidate.blok, candidate.nama,
+    ].filter(Boolean).join(' '));
+  } else if (props.perumahan) {
+    const housingName = normalizeName(props.perumahan);
+    title = `Perumahan ${props.perumahan.replace(/^perumahan\s+/i, '')}`;
+    eyebrow = 'RINGKASAN PERUMAHAN';
+    belongsToArea = (candidate) => (
+      normalizeName(candidate.perumahan) === housingName
+      || normalizeName(candidate.blok) === housingName
+      || (['Blok', 'Kawasan'].includes(candidate.jenis) && normalizeName(candidate.nama) === housingName)
+    );
+  } else {
+    belongsToArea = (candidate) => (
+      candidate.blok === blockName
+      || (['Blok', 'Kawasan'].includes(candidate.jenis) && candidate.nama === blockName)
+    );
+  }
+
+  const areaFeatures = state.raw.features
+    .map((item) => item.properties)
+    .filter(belongsToArea);
+  if (!areaFeatures.some((candidate) => candidate.jenis === props.jenis && candidate.nama === props.nama)) {
+    areaFeatures.push(props);
+  }
+  const surveyFeatures = areaFeatures.filter((item) => !['Blok', 'Kawasan'].includes(item.jenis));
+  const goodCount = surveyFeatures.filter((item) => item.kondisi === 'Baik').length;
+  const badCount = surveyFeatures.filter((item) => item.kondisi === 'Buruk').length;
+  const typeCounts = TYPES
+    .filter((type) => type !== 'Kawasan')
+    .map((type) => ({ type, count: areaFeatures.filter((item) => item.jenis === type).length }))
+    .filter((item) => item.count > 0);
+  const condition = props.kondisi;
+  const conditionClass = condition === 'Baik' ? 'good' : condition === 'Buruk' ? 'bad' : 'unknown';
+  const fields = Object.entries(props).filter(([key]) => !['geometry', 'photo', 'photos'].includes(key));
+
+  byId('feature-panel-eyebrow').textContent = eyebrow;
+  byId('feature-panel-title').textContent = title;
+  byId('feature-panel-content').innerHTML = `
+    <div class="feature-panel-selected">
+      <span class="feature-panel-type">${safeText(props.jenis)}</span>
+      <strong>${safeText(props.nama || props.jenis || 'Fitur terpilih')}</strong>
+      <span class="feature-panel-condition ${conditionClass}">${safeText(condition || 'Kondisi belum dicatat')}</span>
+    </div>
+    <div class="feature-panel-metrics">
+      <div><strong>${surveyFeatures.length}</strong><span>FITUR SURVEI</span></div>
+      <div><strong>${goodCount}</strong><span>KONDISI BAIK</span></div>
+      <div><strong>${badCount}</strong><span>PERLU PERHATIAN</span></div>
+    </div>
+    <section class="feature-panel-section">
+      <h3>Komposisi data</h3>
+      <div class="feature-panel-types">${typeCounts.map((item) => `
+        <div><span>${safeText(item.type)}</span><strong>${item.count}</strong></div>`).join('')}</div>
+    </section>
+    <section class="feature-panel-section">
+      <h3>Detail fitur terpilih</h3>
+      <dl>${fields.map(([key, value]) => `
+        <div><dt>${safeText(key.replaceAll('_', ' '))}</dt><dd>${safeText(value)}</dd></div>`).join('')}</dl>
+    </section>`;
 }
 
 function geometryToTurf(geometry) {
