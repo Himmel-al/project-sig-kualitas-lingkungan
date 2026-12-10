@@ -32,6 +32,20 @@ function collection(features) {
   return { type: 'FeatureCollection', features };
 }
 
+test('uses the adjusted three-indicator default weights', () => {
+  const result = calculateIKLP(collection([block('default-weights')]));
+
+  assert.deepEqual(result.weights, { trash: 0.4, drain: 0.4, tree: 0.2 });
+  assert.deepEqual(Object.keys(result.rows[0].indicators), [
+    'trashBadRatio',
+    'drainBadRatio',
+    'treeScore',
+    'trash',
+    'drain',
+    'tree',
+  ]);
+});
+
 test('maps poor drainage percentages to inverted 0/1/3/5 quality scores', () => {
   const samples = [
     { name: 'none', bad: 0, total: 4, expected: 1 },
@@ -56,7 +70,7 @@ test('maps poor drainage percentages to inverted 0/1/3/5 quality scores', () => 
     }
   });
 
-  const result = calculateIKLP(collection(features), { trash: 0, drain: 1, road: 0, tree: 0 });
+  const result = calculateIKLP(collection(features), { trash: 0, drain: 1, tree: 0 });
   const scores = new Map(result.rows.map((row) => [row.name, row.score]));
   samples.forEach((sample) => assert.equal(scores.get(sample.name), sample.expected));
 });
@@ -73,7 +87,7 @@ test('scores tree density in three equal relative intervals', () => {
     }
   });
 
-  const result = calculateIKLP(collection(features), { trash: 0, drain: 0, road: 0, tree: 1 });
+  const result = calculateIKLP(collection(features), { trash: 0, drain: 0, tree: 1 });
   const treeScores = new Map(result.rows.map((row) => [row.name, row.indicators.treeScore]));
   assert.deepEqual([...treeScores.entries()].sort(), [
     ['block-0', 1],
@@ -87,16 +101,13 @@ test('renormalizes weights when an indicator has no observed status', () => {
   const features = [
     block('covered'),
     surveyPoint('Tong sampah', 'Tong sampah 1', 'covered', 'Baik'),
-    surveyPoint('Jalan', 'Unassigned road', undefined, 'Baik'),
   ];
-  const result = calculateIKLP(collection(features), { trash: 1, drain: 1, road: 1, tree: 0 });
+  const result = calculateIKLP(collection(features), { trash: 1, drain: 1, tree: 0 });
   const [row] = result.rows;
 
   assert.equal(row.indicators.drainBadRatio, null);
-  assert.equal(row.indicators.roadBadRatio, null);
   assert.equal(row.indicators.trashBadRatio, 0);
   assert.equal(row.effectiveWeights.drain, 0);
-  assert.equal(row.effectiveWeights.road, 0);
   assert.equal(row.effectiveWeights.trash, 1);
   assert.equal(row.score, 1);
 });
@@ -109,12 +120,12 @@ test('uses equal-interval quality class boundaries', () => {
     surveyPoint('Tong sampah', 'Good bin', 'two-thirds', 'Baik', 0.001),
     surveyPoint('Drainase', 'Bad drain', 'two-thirds', 'Buruk', 0.001),
   ];
-  const result = calculateIKLP(collection(features), { trash: 1, drain: 0.5, road: 0, tree: 0 });
+  const result = calculateIKLP(collection(features), { trash: 1, drain: 0.5, tree: 0 });
   const oneThird = result.rows.find((row) => row.name === 'one-third');
   const twoThirds = calculateIKLP(
     collection(features.filter((feature) => feature.properties.jenis === 'Blok' && feature.properties.nama === 'two-thirds'
       || feature.properties.blok === 'two-thirds')),
-    { trash: 2, drain: 1, road: 0, tree: 0 },
+    { trash: 2, drain: 1, tree: 0 },
   ).rows[0];
 
   assert.equal(oneThird.score, 1 / 3);

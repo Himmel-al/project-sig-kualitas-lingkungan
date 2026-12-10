@@ -8,7 +8,7 @@ import {
 } from '@turf/turf';
 
 const TYPES = ['Blok', 'Kawasan', 'Jalan', 'Drainase', 'Tong sampah', 'Pohon', 'Tempat masuk'];
-const DEFAULT_WEIGHTS = { trash: 0.3, drain: 0.3, road: 0.25, tree: 0.15 };
+const DEFAULT_WEIGHTS = { trash: 0.4, drain: 0.4, tree: 0.2 };
 
 function assignedFeatures(features, type, blockName) {
   return features.filter((feature) => feature.properties.jenis === type && feature.properties.blok === blockName);
@@ -60,7 +60,6 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
     const trash = assignedFeatures(features, 'Tong sampah', name);
     const drains = assignedFeatures(features, 'Drainase', name);
     const trees = assignedFeatures(features, 'Pohon', name);
-    const roads = assignedFeatures(features, 'Jalan', name);
     const goodBins = trash.filter((feature) => feature.properties.kondisi === 'Baik');
     let servedArea = 0;
 
@@ -85,7 +84,6 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
       unservedRatio: blockArea ? Math.max(0, Math.min(1, 1 - servedArea / blockArea)) : null,
       drainBadRatio: poorConditionRatio(drains),
       treeDensity: blockArea ? trees.length / (blockArea / 10000) : null,
-      roadBadRatio: poorConditionRatio(roads),
     };
   });
 
@@ -102,11 +100,9 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
       trashBadRatio: row.unservedRatio,
       drainBadRatio: row.drainBadRatio,
       treeScore,
-      roadBadRatio: row.roadBadRatio,
       trash: qualityScore(row.unservedRatio),
       drain: qualityScore(row.drainBadRatio),
       tree: treeScore === null ? null : (treeScore - 1) / 2,
-      road: qualityScore(row.roadBadRatio),
     };
     const availableWeightTotal = Object.entries(indicatorWeights).reduce(
       (total, [key, value]) => total + (indicators[key] === null ? 0 : value),

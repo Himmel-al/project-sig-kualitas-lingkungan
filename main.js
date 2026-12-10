@@ -541,7 +541,6 @@ function getWeights() {
   return {
     trash: Number(byId('weight-trash').value),
     drain: Number(byId('weight-drain').value),
-    road: Number(byId('weight-road').value),
     tree: Number(byId('weight-tree').value),
   };
 }
@@ -560,7 +559,6 @@ function updateRankingTable(result, showLayer) {
       <td>${formatPercent(row.indicators.trashBadRatio)}</td>
       <td>${formatPercent(row.indicators.drainBadRatio)}</td>
       <td>${row.indicators.treeScore === null ? '—' : row.indicators.treeScore}</td>
-      <td>${formatPercent(row.indicators.roadBadRatio)}</td>
       <td>${row.score === null
     ? '<span class="score-pill score-na">Data tidak cukup</span>'
     : `<span class="score-pill score-${row.className.toLowerCase()}">${row.score.toFixed(2)} <i>${row.className}</i></span>`}</td>
@@ -677,7 +675,7 @@ function setupAnalysisControls() {
   byId('draw-query').addEventListener('click', startDrawQuery);
   for (const [id, labelId] of [
     ['weight-trash', 'weight-trash-value'], ['weight-drain', 'weight-drain-value'],
-    ['weight-road', 'weight-road-value'], ['weight-tree', 'weight-tree-value'],
+    ['weight-tree', 'weight-tree-value'],
   ]) {
     byId(id).addEventListener('input', () => {
       byId(labelId).textContent = `${byId(id).value}%`;
