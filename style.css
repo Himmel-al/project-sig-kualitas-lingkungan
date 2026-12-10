@@ -256,6 +256,7 @@ h1, h2, h3, p { margin-top: 0; }
 .score-pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 6px; border-radius: 4px; font-weight: 700; }
 .score-pill i { font-size: 7px; font-style: normal; font-weight: 600; }
 .score-tinggi { color: #21744f; background: #e9f4ed; }.score-sedang { color: #976c14; background: #fbf3dc; }.score-rendah { color: #ac3e38; background: #f9e9e7; }
+.score-na { color: #617487; background: #edf1f4; }
 .table-note { margin: 0; padding: 10px 14px; color: #89938c; background: #fbfcfa; border-top: 1px solid #eff1ee; font-size: 8px; line-height: 1.5; }
 .analysis-bottom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 11px; }
 .insight-card { min-height: 150px; padding: 15px; }

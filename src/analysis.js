@@ -18,26 +18,43 @@ function normalizedRatio(good, total) {
   return total ? good / total : 0;
 }
 
-function conditionRatio(features) {
+function poorConditionRatio(features) {
   const observed = features.filter((feature) => ['Baik', 'Buruk'].includes(feature.properties.kondisi));
   if (!observed.length) return null;
-  return normalizedRatio(
-    observed.filter((feature) => feature.properties.kondisi === 'Baik').length,
-    observed.length,
-  );
+  return normalizedRatio(observed.filter((feature) => feature.properties.kondisi === 'Buruk').length, observed.length);
+}
+
+function impactScore(poorRatio) {
+  if (poorRatio === null) return null;
+  if (poorRatio < 0.25) return 0;
+  if (poorRatio <= 0.5) return 1;
+  if (poorRatio <= 0.75) return 3;
+  return 5;
+}
+
+function qualityScore(poorRatio) {
+  const score = impactScore(poorRatio);
+  return score === null ? null : 1 - score / 5;
+}
+
+function treeOrdinalScore(density, maxDensity) {
+  if (density === null) return null;
+  if (!maxDensity) return 1;
+  const relativeDensity = density / maxDensity;
+  if (relativeDensity <= 1 / 3) return 1;
+  if (relativeDensity <= 2 / 3) return 2;
+  return 3;
 }
 
 function classify(score) {
-  if (score < 0.4) return 'Rendah';
-  if (score <= 0.7) return 'Sedang';
+  if (score <= 1 / 3) return 'Rendah';
+  if (score <= 2 / 3) return 'Sedang';
   return 'Tinggi';
 }
 
 export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50) {
   const features = data.features;
   const blocks = features.filter((feature) => feature.properties.jenis === 'Blok');
-  const allRoads = features.filter((feature) => feature.properties.jenis === 'Jalan');
-  const overallRoadScore = conditionRatio(allRoads) ?? 0;
   const rawRows = blocks.map((block) => {
     const name = block.properties.nama;
     const trash = assignedFeatures(features, 'Tong sampah', name);
@@ -65,41 +82,67 @@ export function calculateIKLP(data, weights = DEFAULT_WEIGHTS, bufferMeters = 50
       name,
       block,
       areaHa: blockArea / 10000,
-      trash: conditionRatio(trash) ?? 0,
-      coverage: blockArea ? Math.min(1, servedArea / blockArea) : 0,
-      drain: conditionRatio(drains) ?? 0,
-      treeDensity: blockArea ? trees.length / (blockArea / 10000) : 0,
-      road: conditionRatio(roads) ?? overallRoadScore,
+      unservedRatio: blockArea ? Math.max(0, Math.min(1, 1 - servedArea / blockArea)) : null,
+      drainBadRatio: poorConditionRatio(drains),
+      treeDensity: blockArea ? trees.length / (blockArea / 10000) : null,
+      roadBadRatio: poorConditionRatio(roads),
     };
   });
 
   const maxDensity = Math.max(0, ...rawRows.map((row) => row.treeDensity));
-  const normalizedWeights = { ...DEFAULT_WEIGHTS, ...weights };
-  const weightTotal = Object.values(normalizedWeights).reduce((total, value) => total + Math.max(0, Number(value) || 0), 0);
+  const indicatorWeights = Object.fromEntries(
+    Object.keys(DEFAULT_WEIGHTS).map((key) => [key, Math.max(0, Number(weights[key] ?? DEFAULT_WEIGHTS[key]) || 0)]),
+  );
+  const weightTotal = Object.values(indicatorWeights).reduce((total, value) => total + value, 0);
   if (!weightTotal) throw new Error('Minimal satu bobot indikator harus lebih besar dari nol.');
 
   const rows = rawRows.map((row) => {
+    const treeScore = treeOrdinalScore(row.treeDensity, maxDensity);
     const indicators = {
-      trash: (row.trash + row.coverage) / 2,
-      trashGood: row.trash,
-      coverage: row.coverage,
-      drain: row.drain,
-      road: row.road,
-      tree: maxDensity ? row.treeDensity / maxDensity : 0,
+      trashBadRatio: row.unservedRatio,
+      drainBadRatio: row.drainBadRatio,
+      treeScore,
+      roadBadRatio: row.roadBadRatio,
+      trash: qualityScore(row.unservedRatio),
+      drain: qualityScore(row.drainBadRatio),
+      tree: treeScore === null ? null : (treeScore - 1) / 2,
+      road: qualityScore(row.roadBadRatio),
     };
-    const score = Object.entries(indicators).reduce((sum, [key, value]) => (
-      sum + value * (Math.max(0, Number(normalizedWeights[key]) || 0) / weightTotal)
-    ), 0);
+    const availableWeightTotal = Object.entries(indicatorWeights).reduce(
+      (total, [key, value]) => total + (indicators[key] === null ? 0 : value),
+      0,
+    );
+    const effectiveWeights = Object.fromEntries(
+      Object.entries(indicatorWeights).map(([key, value]) => [
+        key,
+        indicators[key] !== null && availableWeightTotal ? value / availableWeightTotal : 0,
+      ]),
+    );
+    const score = availableWeightTotal
+      ? Object.entries(effectiveWeights).reduce(
+        (sum, [key, value]) => indicators[key] === null ? sum : sum + indicators[key] * value,
+        0,
+      )
+      : null;
     return {
       ...row,
       indicators,
+      effectiveWeights,
       score,
-      className: classify(score),
-      unservedArea: Math.max(0, row.areaHa * 10000 - row.areaHa * 10000 * row.coverage),
+      className: score === null ? null : classify(score),
+      unservedArea: row.unservedRatio === null ? null : row.areaHa * 10000 * row.unservedRatio,
     };
-  }).sort((a, b) => b.score - a.score);
+  }).sort((a, b) => {
+    if (a.score === null) return b.score === null ? a.name.localeCompare(b.name) : 1;
+    if (b.score === null) return -1;
+    return b.score - a.score;
+  });
 
-  return { rows, blocks, weights: Object.fromEntries(Object.entries(normalizedWeights).map(([key, value]) => [key, Math.max(0, Number(value) || 0) / weightTotal])) };
+  return {
+    rows,
+    blocks,
+    weights: Object.fromEntries(Object.entries(indicatorWeights).map(([key, value]) => [key, value / weightTotal])),
+  };
 }
 
 export function calculateServiceAreas(data, bufferMeters) {
