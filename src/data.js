@@ -1,5 +1,10 @@
-import dataGeoJSON from '../data/data_kualitas_lingkungan.json';
-import kmlGeoJSON from '../data/data_kml_survey.json';
+import kuantanRegencyData from '../data/kuantan_regency.json';
+import jondulLamaData from '../data/jondul_lama.json';
+import kembangSariData from '../data/kembang_sari.json';
+import griyaPadatKaryaData from '../data/griya_padat_karya_3.json';
+import umbanSariPermaiData from '../data/umban_sari_permai.json';
+
+const LEGACY_HOUSING_NAME = 'Kuantan Regency';
 
 const photoByFeature = {
   'Blok|Blok B': 'photos/photo-01.jpg',
@@ -45,17 +50,27 @@ const photoByFeature = {
 };
 
 export async function loadData() {
-  const existingFeatures = dataGeoJSON.features.map((feature) => {
+  const kuantanFeatures = kuantanRegencyData.features.map((feature) => {
     const { jenis, nama } = feature.properties;
     const photo = photoByFeature[`${jenis}|${nama}`];
+    const properties = feature.geometry.type === 'Point'
+      ? { ...feature.properties, perumahan: LEGACY_HOUSING_NAME }
+      : feature.properties;
     return {
       ...feature,
-      properties: photo ? { ...feature.properties, photo } : feature.properties,
+      properties: photo ? { ...properties, photo } : properties,
     };
   });
 
   return {
-    ...dataGeoJSON,
-    features: [...existingFeatures, ...kmlGeoJSON.features],
+    type: 'FeatureCollection',
+    name: 'kualitas_lingkungan_permukiman',
+    features: [
+      ...kuantanFeatures,
+      ...jondulLamaData.features,
+      ...kembangSariData.features,
+      ...griyaPadatKaryaData.features,
+      ...umbanSariPermaiData.features,
+    ],
   };
 }

@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "kualitas_lingkungan_permukiman",
+  "name": "kuantan_regency",
   "features": [
     {
       "type": "Feature",
@@ -1108,6 +1108,56 @@
         "kondisi": "Buruk",
         "skor": 0,
         "elevasi_m": 3.44
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46871762569803,
+              0.5387508295075263
+            ],
+            [
+              101.46824235283555,
+              0.5361864491851448
+            ],
+            [
+              101.46836117105117,
+              0.5353250547815608
+            ],
+            [
+              101.47013354276753,
+              0.534463660256963
+            ],
+            [
+              101.47037117919876,
+              0.5348894069911163
+            ],
+            [
+              101.472173255469,
+              0.5350874287178866
+            ],
+            [
+              101.47301488449632,
+              0.537552798680123
+            ],
+            [
+              101.46871762569803,
+              0.5387508295075263
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fill": "#ff6600",
+        "fill-opacity": 0.64,
+        "jenis": "Kawasan",
+        "nama": "Perumahan Kuantan Regency",
+        "blok": "Perumahan Kuantan Regency",
+        "perumahan": "Kuantan Regency"
       }
     }
   ]

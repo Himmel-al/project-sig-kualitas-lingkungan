@@ -1,0 +1,2257 @@
+{
+  "type": "FeatureCollection",
+  "name": "griya_padat_karya_3",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                101.411674685619,
+                0.577744786144775
+              ],
+              [
+                101.411370865866,
+                0.578348502728177
+              ],
+              [
+                101.411209736478,
+                0.578229228219439
+              ],
+              [
+                101.411487345105,
+                0.577658075592425
+              ],
+              [
+                101.411671315751,
+                0.577744800930016
+              ],
+              [
+                101.411671315751,
+                0.577744800930016
+              ],
+              [
+                101.411674685619,
+                0.577744786144775
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                101.412217841557,
+                0.578024003001923
+              ],
+              [
+                101.411912506923,
+                0.57864275533576
+              ],
+              [
+                101.412119180028,
+                0.578747710303211
+              ],
+              [
+                101.41241234764,
+                0.578122648762922
+              ],
+              [
+                101.412213193877,
+                0.57802086059643
+              ],
+              [
+                101.412213193877,
+                0.57802086059643
+              ],
+              [
+                101.412217841557,
+                0.578024003001923
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                101.411726650514,
+                0.577785971699706
+              ],
+              [
+                101.411918098053,
+                0.577888008005008
+              ],
+              [
+                101.411520162155,
+                0.578655946515519
+              ],
+              [
+                101.411353367077,
+                0.578570560916514
+              ],
+              [
+                101.41172810153,
+                0.577786630184534
+              ],
+              [
+                101.41172810153,
+                0.577786630184534
+              ],
+              [
+                101.411726650514,
+                0.577785971699706
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Perumahan Griya Padat Karya 3",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "kondisi": null,
+        "skor": null,
+        "kode": "GPK3",
+        "perumahan": "Griya Padat Karya 3",
+        "subarea_nama": "Area 3; Blok A13; Blok F",
+        "luas_ha": 0.5723,
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/subarea.geojson",
+        "photos": [
+          "photos/survey/griya-padat-karya-3/Area 3.jpg",
+          "photos/survey/griya-padat-karya-3/Blok A13.jpg",
+          "photos/survey/griya-padat-karya-3/Blok F.jpg"
+        ]
+      },
+      "photos": [
+        "photos/survey/griya-padat-karya-3/Area 3.jpg",
+        "photos/survey/griya-padat-karya-3/Blok A13.jpg",
+        "photos/survey/griya-padat-karya-3/Blok F.jpg"
+      ]
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.41170741243965,
+              0.579641234511337
+            ],
+            [
+              101.41145157983705,
+              0.5795077712098173
+            ],
+            [
+              101.41147208768488,
+              0.5791899158182926
+            ],
+            [
+              101.41160538869586,
+              0.5788207934057442
+            ],
+            [
+              101.41024674377644,
+              0.5776980459200052
+            ],
+            [
+              101.41013395061331,
+              0.5766470720450986
+            ],
+            [
+              101.41215910058754,
+              0.5773699370238058
+            ],
+            [
+              101.41198293914559,
+              0.5777913638519648
+            ],
+            [
+              101.41264849716252,
+              0.57815275062393
+            ],
+            [
+              101.41236939218767,
+              0.5788683679262518
+            ],
+            [
+              101.41222626143136,
+              0.5791188339607376
+            ],
+            [
+              101.41170741243965,
+              0.579641234511337
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Kawasan",
+        "nama": "Perumahan Griya Padat Karya 3",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "kondisi": null,
+        "kode": "GPK3",
+        "perumahan": "Griya Padat Karya 3",
+        "luas_ha": 1.0262,
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/kawasan.geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.412028305193,
+          0.578392757432361
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS01",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:32:09+07:00",
+        "nama": "Tong sampah 1",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 20.9208202362061,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.412025335425,
+          0.578400497004478
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS02",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T09:33:04+07:00",
+        "nama": "Tong sampah 2",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 20.7656440734863,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah 2.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411982393581,
+          0.578398151246574
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS03",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:38:43+07:00",
+        "nama": "Tong sampah 3",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 20.4127159118652,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah 3 .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41160973365,
+          0.577856261820422
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS04",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:25:41+07:00",
+        "nama": "Tong sampah 4",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 17.5785255432129,
+        "photo": "photos/survey/griya-padat-karya-3/1_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.410425758,
+          0.577025801898896
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS05",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:33:59+07:00",
+        "nama": "Tong sampah 5",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 8.15602970123291,
+        "photo": "photos/survey/griya-padat-karya-3/2_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.410626648405,
+          0.577265970102601
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS06",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:36:05+07:00",
+        "nama": "Tong sampah 6",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 9.57091903686523,
+        "photo": "photos/survey/griya-padat-karya-3/3_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41062313889,
+          0.577337426887085
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS07",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:38:08+07:00",
+        "nama": "Tong sampah 7",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 10.0727739334106,
+        "photo": "photos/survey/griya-padat-karya-3/4_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41053557998,
+          0.576947375463263
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS08",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:56:22+07:00",
+        "nama": "Tong sampah 8",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 8.00979328155518,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.410884734538,
+          0.577064377324172
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS09",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:58:15+07:00",
+        "nama": "Tong sampah 9",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 9.72195243835449,
+        "photo": "photos/survey/griya-padat-karya-3/5_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411909666807,
+          0.578024010862511
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS10",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T11:01:45+07:00",
+        "nama": "Tong sampah 10",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 21.8088703155518,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah 4.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411873734474,
+          0.578010269948315
+        ]
+      },
+      "properties": {
+        "id": "GPK3-TS11",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Tong sampah",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:07:15+07:00",
+        "nama": "Tong sampah 11",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/sampah.geojson",
+        "elevasi_m": 21.4378890991211,
+        "photo": "photos/survey/griya-padat-karya-3/Tong sampah 5.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411977990047,
+          0.578397297892736
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH01",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:33:54+07:00",
+        "nama": "Pohon 1",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 20.3855857849121,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411995687411,
+          0.578366485837391
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH02",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:35:45+07:00",
+        "nama": "Pohon 2",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 21.0319938659668,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon 3.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41190322934,
+          0.577933123895515
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH03",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T10:59:45+07:00",
+        "nama": "Pohon 3",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 22.2401943206787,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon 2 (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411858000671,
+          0.578131220881614
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH04",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:12:22+07:00",
+        "nama": "Pohon 4",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 20.8787803649902,
+        "photo": "photos/survey/griya-padat-karya-3/1_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411680768402,
+          0.578469550162557
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH05",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:18:37+07:00",
+        "nama": "Pohon 5",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 17.6054954528809,
+        "photo": "photos/survey/griya-padat-karya-3/2_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41151497409,
+          0.578728459446198
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH06",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:20:47+07:00",
+        "nama": "Pohon 6",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 15.2787313461304,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411035678167,
+          0.577428640701136
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH07",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:45:45+07:00",
+        "nama": "Pohon 7",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 11.6733446121216,
+        "photo": "photos/survey/griya-padat-karya-3/3_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411304211291,
+          0.577589355020255
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH08",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:48:55+07:00",
+        "nama": "Pohon 8",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 13.6845016479492,
+        "photo": "photos/survey/griya-padat-karya-3/4_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.412042675298,
+          0.578367912476682
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH09",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:34:36+07:00",
+        "nama": "Pohon 9",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 21.474910736084,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon 2.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411962271429,
+          0.577949404761279
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH10",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T09:49:20+07:00",
+        "nama": "Pohon 10",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 23.0361213684082
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411818478471,
+          0.578102129432346
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH11",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:09:45+07:00",
+        "nama": "Pohon 11",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 20.5479335784912,
+        "photo": "photos/survey/griya-padat-karya-3/5_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411673236178,
+          0.578388395239072
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH12",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:16:44+07:00",
+        "nama": "Pohon 12",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 18.4479446411133,
+        "photo": "photos/survey/griya-padat-karya-3/Pohon .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.411074102228,
+          0.577445018736496
+        ]
+      },
+      "properties": {
+        "id": "GPK3-PH13",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T11:46:34+07:00",
+        "nama": "Pohon 13",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/pohon.geojson",
+        "elevasi_m": 11.7756967544556,
+        "photo": "photos/survey/griya-padat-karya-3/6_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.411966666667,
+            0.577885
+          ],
+          [
+            101.411978333333,
+            0.577868333333333
+          ],
+          [
+            101.411985,
+            0.57785
+          ],
+          [
+            101.411961666667,
+            0.577871666666667
+          ],
+          [
+            101.411945,
+            0.577905
+          ],
+          [
+            101.411936666667,
+            0.577935
+          ],
+          [
+            101.411921666667,
+            0.577948333333333
+          ],
+          [
+            101.4119,
+            0.57797
+          ],
+          [
+            101.411901666667,
+            0.57799
+          ],
+          [
+            101.411891666667,
+            0.578013333333333
+          ],
+          [
+            101.411871666667,
+            0.578048333333333
+          ],
+          [
+            101.41185,
+            0.578075
+          ],
+          [
+            101.411836666667,
+            0.578098333333333
+          ],
+          [
+            101.411825,
+            0.57814
+          ],
+          [
+            101.41181,
+            0.57818
+          ],
+          [
+            101.411788333333,
+            0.57822
+          ],
+          [
+            101.411765,
+            0.578263333333333
+          ],
+          [
+            101.411736666667,
+            0.57831
+          ],
+          [
+            101.411715,
+            0.57835
+          ],
+          [
+            101.411691666667,
+            0.578385
+          ],
+          [
+            101.411676666667,
+            0.578421666666667
+          ],
+          [
+            101.411653333333,
+            0.578463333333333
+          ],
+          [
+            101.411638333333,
+            0.578503333333333
+          ],
+          [
+            101.411621666667,
+            0.578546666666667
+          ],
+          [
+            101.411601666667,
+            0.5786
+          ],
+          [
+            101.411575,
+            0.578636666666667
+          ],
+          [
+            101.411546666667,
+            0.578663333333333
+          ],
+          [
+            101.411518333333,
+            0.578676666666667
+          ],
+          [
+            101.411483333333,
+            0.578673333333333
+          ],
+          [
+            101.411446666667,
+            0.578653333333333
+          ],
+          [
+            101.411413333333,
+            0.57863
+          ],
+          [
+            101.411378333333,
+            0.578608333333333
+          ],
+          [
+            101.411341666667,
+            0.57859
+          ],
+          [
+            101.411323333333,
+            0.578571666666667
+          ],
+          [
+            101.411338333333,
+            0.57854
+          ],
+          [
+            101.411365,
+            0.5785
+          ],
+          [
+            101.411395,
+            0.578445
+          ],
+          [
+            101.411426666667,
+            0.578393333333333
+          ],
+          [
+            101.411453333333,
+            0.578335
+          ],
+          [
+            101.411473333333,
+            0.578273333333333
+          ],
+          [
+            101.41149,
+            0.578225
+          ],
+          [
+            101.411513333333,
+            0.578183333333333
+          ],
+          [
+            101.411531666667,
+            0.578141666666667
+          ],
+          [
+            101.41155,
+            0.5781
+          ],
+          [
+            101.411581666667,
+            0.578053333333333
+          ],
+          [
+            101.411595,
+            0.578026666666667
+          ],
+          [
+            101.411606666667,
+            0.578005
+          ],
+          [
+            101.411616666667,
+            0.577976666666667
+          ],
+          [
+            101.411641666667,
+            0.577926666666667
+          ],
+          [
+            101.411665,
+            0.577873333333333
+          ],
+          [
+            101.411691666667,
+            0.577826666666667
+          ],
+          [
+            101.411708333333,
+            0.577786666666667
+          ],
+          [
+            101.411726666667,
+            0.577751666666667
+          ],
+          [
+            101.411748333333,
+            0.577736666666667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "GPK3-RJ01",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "nama": "Ruas Jalan Griya Padat Karya 3 1",
+        "jalur_asli": "Jalur 2",
+        "panjang_m": 242.5,
+        "n_titik": 54,
+        "jenis": "Jalan",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/jalan.geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.412273333333,
+            0.576811666666667
+          ],
+          [
+            101.41225,
+            0.576825
+          ],
+          [
+            101.412253333333,
+            0.576845
+          ],
+          [
+            101.412285,
+            0.576876666666667
+          ],
+          [
+            101.412346666667,
+            0.576928333333333
+          ],
+          [
+            101.412393333333,
+            0.576975
+          ],
+          [
+            101.412443333333,
+            0.577026666666667
+          ],
+          [
+            101.412493333333,
+            0.577076666666667
+          ],
+          [
+            101.412538333333,
+            0.577125
+          ],
+          [
+            101.412586666667,
+            0.577183333333333
+          ],
+          [
+            101.412635,
+            0.577243333333333
+          ],
+          [
+            101.41269,
+            0.577303333333333
+          ],
+          [
+            101.412736666667,
+            0.57736
+          ],
+          [
+            101.41277,
+            0.57741
+          ],
+          [
+            101.412801666667,
+            0.577448333333333
+          ],
+          [
+            101.412781666667,
+            0.577481666666667
+          ],
+          [
+            101.412733333333,
+            0.577511666666667
+          ],
+          [
+            101.412681666667,
+            0.57755
+          ],
+          [
+            101.412636666667,
+            0.577578333333333
+          ],
+          [
+            101.412598333333,
+            0.577606666666667
+          ],
+          [
+            101.41256,
+            0.577645
+          ],
+          [
+            101.41252,
+            0.577706666666667
+          ],
+          [
+            101.412476666667,
+            0.577786666666667
+          ],
+          [
+            101.412443333333,
+            0.57786
+          ],
+          [
+            101.412423333333,
+            0.577931666666667
+          ],
+          [
+            101.4124,
+            0.577985
+          ],
+          [
+            101.412381666667,
+            0.578021666666667
+          ],
+          [
+            101.412395,
+            0.578073333333333
+          ],
+          [
+            101.412451666667,
+            0.578113333333333
+          ],
+          [
+            101.412518333333,
+            0.57814
+          ],
+          [
+            101.41258,
+            0.57817
+          ],
+          [
+            101.412626666667,
+            0.578198333333333
+          ],
+          [
+            101.41264,
+            0.578253333333333
+          ],
+          [
+            101.412618333333,
+            0.5783
+          ],
+          [
+            101.412588333333,
+            0.578358333333333
+          ],
+          [
+            101.412553333333,
+            0.578426666666667
+          ],
+          [
+            101.412526666667,
+            0.578498333333333
+          ],
+          [
+            101.412503333333,
+            0.57858
+          ],
+          [
+            101.412481666667,
+            0.578655
+          ],
+          [
+            101.412456666667,
+            0.578728333333333
+          ],
+          [
+            101.412438333333,
+            0.578793333333333
+          ],
+          [
+            101.412418333333,
+            0.578861666666667
+          ],
+          [
+            101.412393333333,
+            0.578931666666667
+          ],
+          [
+            101.412371666667,
+            0.578978333333333
+          ],
+          [
+            101.41234,
+            0.579018333333333
+          ],
+          [
+            101.412306666667,
+            0.57907
+          ],
+          [
+            101.41227,
+            0.579121666666667
+          ],
+          [
+            101.412226666667,
+            0.579166666666667
+          ],
+          [
+            101.412188333333,
+            0.579206666666667
+          ],
+          [
+            101.412153333333,
+            0.57926
+          ],
+          [
+            101.412125,
+            0.579316666666667
+          ],
+          [
+            101.412081666667,
+            0.579373333333333
+          ],
+          [
+            101.412033333333,
+            0.579436666666667
+          ],
+          [
+            101.411993333333,
+            0.579505
+          ],
+          [
+            101.411935,
+            0.579575
+          ],
+          [
+            101.411905,
+            0.57964
+          ],
+          [
+            101.411893333333,
+            0.579695
+          ],
+          [
+            101.411908333333,
+            0.579725
+          ],
+          [
+            101.411948333333,
+            0.57975
+          ],
+          [
+            101.412018333333,
+            0.579758333333333
+          ],
+          [
+            101.412078333333,
+            0.579768333333333
+          ],
+          [
+            101.41213,
+            0.579793333333333
+          ],
+          [
+            101.412171666667,
+            0.57982
+          ],
+          [
+            101.412208333333,
+            0.579826666666667
+          ],
+          [
+            101.412253333333,
+            0.579805
+          ],
+          [
+            101.412303333333,
+            0.579765
+          ],
+          [
+            101.412355,
+            0.579721666666667
+          ],
+          [
+            101.412386666667,
+            0.579678333333333
+          ],
+          [
+            101.412421666667,
+            0.57963
+          ],
+          [
+            101.412463333333,
+            0.579576666666667
+          ],
+          [
+            101.412511666667,
+            0.579528333333333
+          ],
+          [
+            101.412551666667,
+            0.579476666666667
+          ],
+          [
+            101.412583333333,
+            0.579426666666667
+          ],
+          [
+            101.412615,
+            0.579378333333333
+          ],
+          [
+            101.412645,
+            0.579318333333333
+          ],
+          [
+            101.412673333333,
+            0.579251666666667
+          ],
+          [
+            101.412708333333,
+            0.579185
+          ],
+          [
+            101.412738333333,
+            0.579123333333333
+          ],
+          [
+            101.412783333333,
+            0.579058333333333
+          ],
+          [
+            101.412823333333,
+            0.579008333333333
+          ],
+          [
+            101.41286,
+            0.578965
+          ],
+          [
+            101.412883333333,
+            0.578921666666667
+          ],
+          [
+            101.412883333333,
+            0.578873333333333
+          ],
+          [
+            101.412866666667,
+            0.578863333333333
+          ],
+          [
+            101.412855,
+            0.578895
+          ],
+          [
+            101.412836666667,
+            0.578938333333333
+          ],
+          [
+            101.412796666667,
+            0.578996666666667
+          ],
+          [
+            101.412753333333,
+            0.579061666666667
+          ],
+          [
+            101.41271,
+            0.579121666666667
+          ],
+          [
+            101.412668333333,
+            0.579186666666667
+          ],
+          [
+            101.412625,
+            0.57925
+          ],
+          [
+            101.412581666667,
+            0.579315
+          ],
+          [
+            101.412548333333,
+            0.579373333333333
+          ],
+          [
+            101.412511666667,
+            0.57943
+          ],
+          [
+            101.412478333333,
+            0.579478333333333
+          ],
+          [
+            101.412436666667,
+            0.579531666666667
+          ],
+          [
+            101.412396666667,
+            0.579575
+          ],
+          [
+            101.412353333333,
+            0.579621666666667
+          ],
+          [
+            101.412308333333,
+            0.579666666666667
+          ],
+          [
+            101.412268333333,
+            0.579715
+          ],
+          [
+            101.412231666667,
+            0.57976
+          ],
+          [
+            101.41219,
+            0.579801666666667
+          ],
+          [
+            101.412148333333,
+            0.579823333333333
+          ],
+          [
+            101.412108333333,
+            0.579823333333333
+          ],
+          [
+            101.412063333333,
+            0.5798
+          ],
+          [
+            101.41203,
+            0.579771666666667
+          ],
+          [
+            101.412003333333,
+            0.579748333333333
+          ],
+          [
+            101.411975,
+            0.579723333333333
+          ],
+          [
+            101.411936666667,
+            0.579693333333333
+          ],
+          [
+            101.411891666667,
+            0.579665
+          ],
+          [
+            101.411878333333,
+            0.579643333333333
+          ],
+          [
+            101.411853333333,
+            0.57964
+          ],
+          [
+            101.411826666667,
+            0.579668333333333
+          ],
+          [
+            101.411805,
+            0.57971
+          ],
+          [
+            101.411795,
+            0.579758333333333
+          ],
+          [
+            101.411806666667,
+            0.579773333333333
+          ],
+          [
+            101.41178,
+            0.579788333333333
+          ],
+          [
+            101.411761666667,
+            0.579781666666667
+          ],
+          [
+            101.411751666667,
+            0.5798
+          ],
+          [
+            101.411766666667,
+            0.57981
+          ],
+          [
+            101.411771666667,
+            0.579788333333333
+          ],
+          [
+            101.411796666667,
+            0.579755
+          ],
+          [
+            101.411828333333,
+            0.579713333333333
+          ],
+          [
+            101.411871666667,
+            0.579655
+          ],
+          [
+            101.41193,
+            0.579583333333333
+          ],
+          [
+            101.412003333333,
+            0.579503333333333
+          ],
+          [
+            101.41208,
+            0.57942
+          ],
+          [
+            101.412146666667,
+            0.579345
+          ],
+          [
+            101.412195,
+            0.579278333333333
+          ],
+          [
+            101.41224,
+            0.579196666666667
+          ],
+          [
+            101.412296666667,
+            0.57911
+          ],
+          [
+            101.412358333333,
+            0.579043333333333
+          ],
+          [
+            101.412393333333,
+            0.579008333333333
+          ],
+          [
+            101.412408333333,
+            0.578961666666667
+          ],
+          [
+            101.412401666667,
+            0.578921666666667
+          ],
+          [
+            101.412371666667,
+            0.578886666666667
+          ],
+          [
+            101.412303333333,
+            0.578876666666667
+          ],
+          [
+            101.412236666667,
+            0.578861666666667
+          ],
+          [
+            101.412181666667,
+            0.578835
+          ],
+          [
+            101.412136666667,
+            0.578808333333333
+          ],
+          [
+            101.412098333333,
+            0.578788333333333
+          ],
+          [
+            101.412076666667,
+            0.578766666666667
+          ],
+          [
+            101.412048333333,
+            0.578741666666667
+          ],
+          [
+            101.412011666667,
+            0.57872
+          ],
+          [
+            101.411981666667,
+            0.578691666666667
+          ],
+          [
+            101.41197,
+            0.578665
+          ],
+          [
+            101.411941666667,
+            0.578651666666667
+          ],
+          [
+            101.411868333333,
+            0.578641666666667
+          ],
+          [
+            101.411823333333,
+            0.578683333333333
+          ],
+          [
+            101.411831666667,
+            0.578743333333333
+          ],
+          [
+            101.411815,
+            0.578795
+          ],
+          [
+            101.4118,
+            0.578828333333333
+          ],
+          [
+            101.411778333333,
+            0.578876666666667
+          ],
+          [
+            101.41176,
+            0.578891666666667
+          ],
+          [
+            101.411743333333,
+            0.578913333333333
+          ],
+          [
+            101.411721666667,
+            0.578948333333333
+          ],
+          [
+            101.411693333333,
+            0.578998333333333
+          ],
+          [
+            101.411676666667,
+            0.579036666666667
+          ],
+          [
+            101.411655,
+            0.579078333333333
+          ],
+          [
+            101.411636666667,
+            0.57912
+          ],
+          [
+            101.411618333333,
+            0.579131666666667
+          ],
+          [
+            101.411646666667,
+            0.579135
+          ],
+          [
+            101.411676666667,
+            0.57909
+          ],
+          [
+            101.411691666667,
+            0.579025
+          ],
+          [
+            101.411708333333,
+            0.57898
+          ],
+          [
+            101.41173,
+            0.578948333333333
+          ],
+          [
+            101.411755,
+            0.578916666666667
+          ],
+          [
+            101.411775,
+            0.578873333333333
+          ],
+          [
+            101.4118,
+            0.578826666666667
+          ],
+          [
+            101.411831666667,
+            0.578773333333333
+          ],
+          [
+            101.411851666667,
+            0.578703333333333
+          ],
+          [
+            101.41187,
+            0.578648333333333
+          ],
+          [
+            101.411888333333,
+            0.578605
+          ],
+          [
+            101.411908333333,
+            0.57856
+          ],
+          [
+            101.41193,
+            0.578518333333333
+          ],
+          [
+            101.411961666667,
+            0.578471666666667
+          ],
+          [
+            101.411985,
+            0.578421666666667
+          ],
+          [
+            101.412011666667,
+            0.578383333333333
+          ],
+          [
+            101.412046666667,
+            0.578351666666667
+          ],
+          [
+            101.412063333333,
+            0.578296666666667
+          ],
+          [
+            101.412081666667,
+            0.578243333333333
+          ],
+          [
+            101.412103333333,
+            0.5782
+          ],
+          [
+            101.41212,
+            0.578151666666667
+          ],
+          [
+            101.41214,
+            0.578101666666667
+          ],
+          [
+            101.412175,
+            0.578051666666667
+          ],
+          [
+            101.412223333333,
+            0.57802
+          ],
+          [
+            101.412235,
+            0.578001666666667
+          ],
+          [
+            101.412216666667,
+            0.577988333333333
+          ],
+          [
+            101.412175,
+            0.577963333333333
+          ],
+          [
+            101.412125,
+            0.577933333333333
+          ],
+          [
+            101.412078333333,
+            0.577901666666667
+          ],
+          [
+            101.41204,
+            0.577876666666667
+          ],
+          [
+            101.411996666667,
+            0.577851666666667
+          ],
+          [
+            101.411956666667,
+            0.577833333333333
+          ],
+          [
+            101.41191,
+            0.577805
+          ],
+          [
+            101.411855,
+            0.577765
+          ],
+          [
+            101.411803333333,
+            0.57773
+          ],
+          [
+            101.411751666667,
+            0.577701666666667
+          ],
+          [
+            101.411706666667,
+            0.577678333333333
+          ],
+          [
+            101.41167,
+            0.577661666666667
+          ],
+          [
+            101.411621666667,
+            0.577643333333333
+          ],
+          [
+            101.411585,
+            0.577623333333333
+          ],
+          [
+            101.411531666667,
+            0.577601666666667
+          ],
+          [
+            101.411483333333,
+            0.577588333333333
+          ],
+          [
+            101.41143,
+            0.577571666666667
+          ],
+          [
+            101.41137,
+            0.577556666666667
+          ],
+          [
+            101.411325,
+            0.57754
+          ],
+          [
+            101.411296666667,
+            0.577528333333333
+          ],
+          [
+            101.411266666667,
+            0.57752
+          ],
+          [
+            101.411218333333,
+            0.577501666666667
+          ],
+          [
+            101.411168333333,
+            0.577485
+          ],
+          [
+            101.411108333333,
+            0.57746
+          ],
+          [
+            101.411036666667,
+            0.577436666666667
+          ],
+          [
+            101.410946666667,
+            0.577415
+          ],
+          [
+            101.410878333333,
+            0.577395
+          ],
+          [
+            101.410825,
+            0.577381666666667
+          ],
+          [
+            101.410785,
+            0.577366666666667
+          ],
+          [
+            101.41071,
+            0.577338333333333
+          ],
+          [
+            101.410643333333,
+            0.577313333333333
+          ],
+          [
+            101.410568333333,
+            0.577286666666667
+          ],
+          [
+            101.410498333333,
+            0.577263333333333
+          ],
+          [
+            101.410443333333,
+            0.577245
+          ],
+          [
+            101.410401666667,
+            0.577221666666667
+          ],
+          [
+            101.410386666667,
+            0.577163333333333
+          ],
+          [
+            101.410386666667,
+            0.577106666666667
+          ],
+          [
+            101.410378333333,
+            0.577046666666667
+          ],
+          [
+            101.410386666667,
+            0.576995
+          ],
+          [
+            101.410415,
+            0.576968333333333
+          ],
+          [
+            101.410456666667,
+            0.57696
+          ],
+          [
+            101.410503333333,
+            0.576958333333333
+          ],
+          [
+            101.410485,
+            0.576946666666667
+          ],
+          [
+            101.41047,
+            0.576963333333333
+          ],
+          [
+            101.410485,
+            0.576933333333333
+          ],
+          [
+            101.410445,
+            0.576945
+          ],
+          [
+            101.410413333333,
+            0.576976666666667
+          ],
+          [
+            101.410401666667,
+            0.577028333333333
+          ],
+          [
+            101.410403333333,
+            0.577081666666667
+          ],
+          [
+            101.41041,
+            0.577131666666667
+          ],
+          [
+            101.41042,
+            0.577175
+          ],
+          [
+            101.41045,
+            0.577213333333333
+          ],
+          [
+            101.410498333333,
+            0.57724
+          ],
+          [
+            101.41055,
+            0.577261666666667
+          ],
+          [
+            101.410606666667,
+            0.577285
+          ],
+          [
+            101.410661666667,
+            0.577311666666667
+          ],
+          [
+            101.410723333333,
+            0.577341666666667
+          ],
+          [
+            101.410775,
+            0.577366666666667
+          ],
+          [
+            101.410818333333,
+            0.577405
+          ],
+          [
+            101.410851666667,
+            0.577446666666667
+          ],
+          [
+            101.410925,
+            0.577476666666667
+          ],
+          [
+            101.410991666667,
+            0.577496666666667
+          ],
+          [
+            101.411071666667,
+            0.577506666666667
+          ],
+          [
+            101.411148333333,
+            0.577525
+          ],
+          [
+            101.411208333333,
+            0.57754
+          ],
+          [
+            101.411263333333,
+            0.577538333333333
+          ],
+          [
+            101.411311666667,
+            0.577541666666667
+          ],
+          [
+            101.41136,
+            0.577548333333333
+          ],
+          [
+            101.411416666667,
+            0.577583333333333
+          ],
+          [
+            101.411465,
+            0.5776
+          ],
+          [
+            101.411521666667,
+            0.577633333333333
+          ],
+          [
+            101.411588333333,
+            0.577661666666667
+          ],
+          [
+            101.411645,
+            0.577676666666667
+          ],
+          [
+            101.41169,
+            0.577696666666667
+          ],
+          [
+            101.411748333333,
+            0.577733333333333
+          ],
+          [
+            101.411808333333,
+            0.577775
+          ],
+          [
+            101.411888333333,
+            0.57782
+          ],
+          [
+            101.411966666667,
+            0.577856666666667
+          ],
+          [
+            101.41204,
+            0.577886666666667
+          ],
+          [
+            101.412101666667,
+            0.577913333333333
+          ],
+          [
+            101.41213,
+            0.577943333333333
+          ],
+          [
+            101.412173333333,
+            0.577983333333333
+          ],
+          [
+            101.412206666667,
+            0.578005
+          ],
+          [
+            101.412198333333,
+            0.578036666666667
+          ],
+          [
+            101.412175,
+            0.578075
+          ],
+          [
+            101.412145,
+            0.578116666666667
+          ],
+          [
+            101.412121666667,
+            0.578168333333333
+          ],
+          [
+            101.412095,
+            0.578205
+          ],
+          [
+            101.41207,
+            0.57824
+          ],
+          [
+            101.41205,
+            0.578276666666667
+          ],
+          [
+            101.412028333333,
+            0.57831
+          ],
+          [
+            101.412006666667,
+            0.578361666666667
+          ],
+          [
+            101.41199,
+            0.578376666666667
+          ],
+          [
+            101.411986666667,
+            0.578396666666667
+          ],
+          [
+            101.411981666667,
+            0.57843
+          ],
+          [
+            101.411986666667,
+            0.578405
+          ],
+          [
+            101.411996666667,
+            0.578383333333333
+          ],
+          [
+            101.412013333333,
+            0.578371666666667
+          ],
+          [
+            101.41205,
+            0.57839
+          ],
+          [
+            101.412043333333,
+            0.578356666666667
+          ],
+          [
+            101.412021666667,
+            0.578388333333333
+          ],
+          [
+            101.41204,
+            0.578388333333333
+          ],
+          [
+            101.412035,
+            0.578363333333333
+          ],
+          [
+            101.412053333333,
+            0.57837
+          ],
+          [
+            101.412055,
+            0.578351666666667
+          ],
+          [
+            101.41206,
+            0.578371666666667
+          ],
+          [
+            101.412036666667,
+            0.578363333333333
+          ],
+          [
+            101.412058333333,
+            0.578371666666667
+          ],
+          [
+            101.412076666667,
+            0.578376666666667
+          ],
+          [
+            101.412055,
+            0.578368333333333
+          ],
+          [
+            101.412056666667,
+            0.578386666666667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "GPK3-RJ02",
+        "perumahan": "Griya Padat Karya 3",
+        "kode": "GPK3",
+        "nama": "Ruas Jalan Griya Padat Karya 3 2",
+        "jalur_asli": "Jalur 6",
+        "panjang_m": 1810.2,
+        "n_titik": 299,
+        "jenis": "Jalan",
+        "blok": "Perumahan Griya Padat Karya 3",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Griya Padat Karya 3",
+        "sumber_data": "GeoJSON_Griya_Padat_Karya_3.zip/jalan.geojson"
+      }
+    }
+  ]
+}

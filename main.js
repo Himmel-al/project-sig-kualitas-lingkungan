@@ -14,7 +14,7 @@ import Overlay from 'ol/Overlay';
 import Draw from 'ol/interaction/Draw';
 import { fromLonLat } from 'ol/proj';
 import { Fill, Icon, Stroke, Style, Text } from 'ol/style';
-import { booleanIntersects, booleanPointInPolygon } from '@turf/turf';
+import { booleanIntersects, booleanPointInPolygon, buffer } from '@turf/turf';
 import { calculateIKLP, calculateServiceAreas, getHotspotFeatures } from './src/analysis.js';
 import { loadData } from './src/data.js';
 
@@ -28,6 +28,11 @@ const TYPE_COLORS = {
   Pohon: '#6984a0',
   'Tempat masuk': '#5274c7',
 };
+const KAWASAN_MARGIN_NAMES = new Set([
+  'kembang sari',
+  'umban sari permai',
+]);
+const kawasanDisplayGeometryCache = new WeakMap();
 const POINT_ICON_PATHS = {
   Drainase: '<path d="M16 8c-3.1 4.1-5.3 7-5.3 10.1a5.3 5.3 0 0 0 10.6 0C21.3 15 19.1 12.1 16 8Z" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M11 23h10m-8 2.5h6" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.6"/>',
   'Tong sampah': '<path d="M10 13h12l-1 11h-10l-1-11Zm-1.5-2h15M13 11l.7-2h4.6l.7 2m-5.5 4v6m4-6v6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>',
@@ -150,8 +155,22 @@ function roadStyle(feature) {
   return new Style({ stroke: new Stroke({ color, width: 4, lineCap: 'round', lineJoin: 'round' }) });
 }
 
-function kawasanStyle() {
+function kawasanStyle(feature) {
+  let geometry = feature.getGeometry();
+  const housingName = String(feature.get('perumahan') || '').trim().toLowerCase();
+  if (KAWASAN_MARGIN_NAMES.has(housingName)) {
+    geometry = kawasanDisplayGeometryCache.get(feature);
+    if (!geometry) {
+      const bufferedFeature = buffer(geometryToTurf(feature.getGeometry()), 5, { units: 'meters' });
+      geometry = geojsonFormat.readGeometry(bufferedFeature.geometry, {
+        dataProjection: 'EPSG:4326',
+        featureProjection: 'EPSG:3857',
+      });
+      kawasanDisplayGeometryCache.set(feature, geometry);
+    }
+  }
   return new Style({
+    geometry,
     stroke: new Stroke({ color: TYPE_COLORS.Kawasan, width: 2, lineDash: [8, 5] }),
   });
 }
@@ -173,7 +192,7 @@ function createLayers() {
     const features = vectorFeatures.filter((feature) => feature.get('jenis') === type);
     const layer = makeVector(type, features, (feature, resolution) => {
       if (type === 'Blok') return blockStyle(feature, false);
-      if (type === 'Kawasan') return kawasanStyle();
+      if (type === 'Kawasan') return kawasanStyle(feature);
       if (type === 'Jalan') return roadStyle(feature);
       return getPointStyle(feature);
     }, type === 'Blok' ? 3 : type === 'Kawasan' ? 4 : type === 'Jalan' ? 5 : 6);
@@ -437,12 +456,14 @@ function renderFeaturePanel(feature) {
     ].filter(Boolean).join(' '));
   } else if (props.perumahan) {
     const housingName = normalizeName(props.perumahan);
+    const isUnattributedEntry = ['Tempat masuk', 'Kawasan'].includes(props.jenis) && !source;
     title = `Perumahan ${props.perumahan.replace(/^perumahan\s+/i, '')}`;
     eyebrow = 'RINGKASAN PERUMAHAN';
     belongsToArea = (candidate) => (
       normalizeName(candidate.perumahan) === housingName
       || normalizeName(candidate.blok) === housingName
       || (['Blok', 'Kawasan'].includes(candidate.jenis) && normalizeName(candidate.nama) === housingName)
+      || (isUnattributedEntry && !candidate.sumber_data)
     );
   } else {
     belongsToArea = (candidate) => (
