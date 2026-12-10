@@ -81,15 +81,6 @@ function safeText(value) {
   return element.innerHTML;
 }
 
-<<<<<<< HEAD
-=======
-function classForScore(score) {
-  if (score < 0.4) return 'Rendah';
-  if (score <= 0.7) return 'Sedang';
-  return 'Tinggi';
-}
-
->>>>>>> himmel/main
 function getLayerFeatureColor(feature) {
   const condition = feature.get('kondisi');
   if (condition === 'Baik') return '#20865c';
@@ -136,17 +127,11 @@ function blockStyle(feature, analyzed = false) {
   let stroke = '#46635e';
   if (analyzed && ranking) {
     fill = ranking.className === 'Tinggi' ? 'rgba(48,151,104,0.43)'
-<<<<<<< HEAD
       : ranking.className === 'Sedang' ? 'rgba(226,177,67,0.48)'
         : ranking.className === 'Rendah' ? 'rgba(205,77,69,0.46)' : 'rgba(105,132,160,0.25)';
     stroke = ranking.className === 'Tinggi' ? '#23865d'
       : ranking.className === 'Sedang' ? '#b8841d'
         : ranking.className === 'Rendah' ? '#bd4943' : '#6984a0';
-=======
-      : ranking.className === 'Sedang' ? 'rgba(226,177,67,0.48)' : 'rgba(205,77,69,0.46)';
-    stroke = ranking.className === 'Tinggi' ? '#23865d'
-      : ranking.className === 'Sedang' ? '#b8841d' : '#bd4943';
->>>>>>> himmel/main
   }
   return new Style({
     fill: new Fill({ color: fill }),
@@ -556,28 +541,20 @@ function getWeights() {
   return {
     trash: Number(byId('weight-trash').value),
     drain: Number(byId('weight-drain').value),
-<<<<<<< HEAD
-=======
-    road: Number(byId('weight-road').value),
->>>>>>> himmel/main
     tree: Number(byId('weight-tree').value),
   };
 }
 
-<<<<<<< HEAD
 function formatPercent(ratio) {
   return ratio === null ? '—' : `${(ratio * 100).toFixed(0)}%`;
 }
 
-=======
->>>>>>> himmel/main
 function updateRankingTable(result, showLayer) {
   state.ranking = result.rows;
   if (showLayer) state.layerVisibility.IKLP = true;
   syncLayerCheckboxes();
   byId('ranking-body').innerHTML = result.rows.map((row, index) => `
     <tr>
-<<<<<<< HEAD
       <td><span class="rank-number">${row.score === null ? '—' : String(index + 1).padStart(2, '0')}</span><strong>${safeText(row.name)}</strong></td>
       <td>${formatPercent(row.indicators.trashBadRatio)}</td>
       <td>${formatPercent(row.indicators.drainBadRatio)}</td>
@@ -587,26 +564,13 @@ function updateRankingTable(result, showLayer) {
     : `<span class="score-pill score-${row.className.toLowerCase()}">${row.score.toFixed(2)} <i>${row.className}</i></span>`}</td>
     </tr>`).join('');
   const worst = result.rows.filter((row) => row.score !== null).slice(-1)[0];
-=======
-      <td><span class="rank-number">${String(index + 1).padStart(2, '0')}</span><strong>${safeText(row.name)}</strong></td>
-      <td>${row.indicators.trashGood.toFixed(2)}</td><td>${row.indicators.coverage.toFixed(2)}</td>
-      <td>${row.indicators.drain.toFixed(2)}</td>
-      <td>${row.indicators.tree.toFixed(2)}</td><td>${row.indicators.road.toFixed(2)}</td>
-      <td><span class="score-pill score-${row.className.toLowerCase()}">${row.score.toFixed(2)} <i>${row.className}</i></span></td>
-    </tr>`).join('');
-  const worst = result.rows[result.rows.length - 1];
->>>>>>> himmel/main
   const priorityDrains = getHotspotFeatures(state.raw).filter((feature) => (
     feature.properties.jenis === 'Drainase' && feature.properties.prioritas_tinggi
   ));
   byId('conclusion-content').innerHTML = `
-<<<<<<< HEAD
     ${worst
     ? `<p>Blok dengan IKLP terendah adalah <strong>${safeText(worst.name)}</strong> dengan skor <strong>${worst.score.toFixed(2)} (${worst.className})</strong>. Prioritaskan peningkatan indikator sampah dan drainase di blok tersebut.</p>`
     : '<p>IKLP belum dapat dihitung karena tidak ada indikator berbobot yang memiliki data untuk blok-blok ini.</p>'}
-=======
-    <p>Blok dengan IKLP terendah adalah <strong>${safeText(worst.name)}</strong> dengan skor <strong>${worst.score.toFixed(2)} (${worst.className})</strong>. Prioritaskan peningkatan indikator sampah dan drainase di blok tersebut.</p>
->>>>>>> himmel/main
     <p class="insight-stat"><strong>${priorityDrains.length}</strong> titik drainase buruk berelevasi di bawah rata-rata survei drainase (${(
       state.raw.features.filter((feature) => feature.properties.jenis === 'Drainase')
         .reduce((sum, feature) => sum + Number(feature.properties.elevasi_m || 0), 0)
@@ -711,11 +675,7 @@ function setupAnalysisControls() {
   byId('draw-query').addEventListener('click', startDrawQuery);
   for (const [id, labelId] of [
     ['weight-trash', 'weight-trash-value'], ['weight-drain', 'weight-drain-value'],
-<<<<<<< HEAD
     ['weight-tree', 'weight-tree-value'],
-=======
-    ['weight-road', 'weight-road-value'], ['weight-tree', 'weight-tree-value'],
->>>>>>> himmel/main
   ]) {
     byId(id).addEventListener('input', () => {
       byId(labelId).textContent = `${byId(id).value}%`;

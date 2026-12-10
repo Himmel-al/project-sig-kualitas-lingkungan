@@ -122,20 +122,11 @@
         <div class="analysis-heading"><p class="eyebrow">ANALISIS SPASIAL · PEKANBARU</p><h1>Dari peta menuju <em>prioritas.</em></h1><p>Jalankan analisis di browser pada data survei untuk membandingkan blok dan menemukan area yang membutuhkan perhatian.</p><a class="text-link" href="#peta">← Kembali ke peta</a></div>
         <div class="analysis-layout">
           <div class="analysis-controls">
-<<<<<<< HEAD
             <section class="analysis-card"><div class="analysis-card-title"><span class="analysis-icon">◈</span><div><h2>Indeks kualitas lingkungan</h2><p>Weighted overlay per blok · 0–1 (makin tinggi makin baik)</p></div></div>
               <div class="weight-control"><label for="weight-trash"><span>Persampahan</span><strong id="weight-trash-value">40%</strong></label><input id="weight-trash" type="range" min="0" max="100" value="40"></div>
               <div class="weight-control"><label for="weight-drain"><span>Drainase</span><strong id="weight-drain-value">40%</strong></label><input id="weight-drain" type="range" min="0" max="100" value="40"></div>
               <div class="weight-control"><label for="weight-tree"><span>Kerapatan pohon</span><strong id="weight-tree-value">20%</strong></label><input id="weight-tree" type="range" min="0" max="100" value="20"></div>
               <p class="weight-note">Skor 0/1/3/5 mengadaptasi aspek persampahan dan drainase pada Permen PUPR No. 14/PRT/M/2018; skor pohon 1–3 mengadaptasi Farizki &amp; Anurogo (2017), dengan batas kepadatan relatif sementara. Bobot indikator tanpa data dinormalisasi ulang per blok.</p>
-=======
-            <section class="analysis-card"><div class="analysis-card-title"><span class="analysis-icon">◈</span><div><h2>Indeks kualitas lingkungan</h2><p>Weighted overlay per blok · skor 0–1</p></div></div>
-              <div class="weight-control"><label for="weight-trash"><span>Tempat sampah</span><strong id="weight-trash-value">30%</strong></label><input id="weight-trash" type="range" min="0" max="100" value="30"></div>
-              <div class="weight-control"><label for="weight-drain"><span>Drainase</span><strong id="weight-drain-value">30%</strong></label><input id="weight-drain" type="range" min="0" max="100" value="30"></div>
-              <div class="weight-control"><label for="weight-road"><span>Jalan</span><strong id="weight-road-value">25%</strong></label><input id="weight-road" type="range" min="0" max="100" value="25"></div>
-              <div class="weight-control"><label for="weight-tree"><span>Kerapatan pohon</span><strong id="weight-tree-value">15%</strong></label><input id="weight-tree" type="range" min="0" max="100" value="15"></div>
-              <p class="weight-note">Bobot dinormalisasi otomatis saat dihitung. Kerapatan pohon dinormalisasi relatif terhadap blok dengan nilai tertinggi.</p>
->>>>>>> himmel/main
               <button id="run-iklp" class="button button-primary full-button" type="button">Hitung ulang IKLP <span aria-hidden="true">→</span></button>
             </section>
             <section class="analysis-card"><div class="analysis-card-title"><span class="analysis-icon">◉</span><div><h2>Buffer layanan sampah</h2><p>Jangkauan tong sampah kondisi baik</p></div></div>
@@ -152,13 +143,8 @@
           </div>
           <div class="analysis-results">
             <div class="ranking-card"><div class="results-title"><div><p class="eyebrow">HASIL ANALISIS</p><h2>Indeks per blok</h2></div><span class="class-key"><i class="class-high"></i>Tinggi <i class="class-mid"></i>Sedang <i class="class-low"></i>Rendah</span></div>
-<<<<<<< HEAD
               <div class="table-wrap"><table><thead><tr><th>PERINGKAT · BLOK</th><th>AREA DI LUAR<br>BUFFER SAMPAH</th><th>DRAINASE<br>BURUK</th><th>POHON<br>(SKOR 1–3)</th><th>IKLP<br>(KUALITAS)</th></tr></thead><tbody id="ranking-body"></tbody></table></div>
               <p class="table-note">Persentase buruk dikonversi: &lt;25% = 0, 25–50% = 1, &gt;50–75% = 3, &gt;75% = 5; skor kualitas = 1 − skor dampak/5. Kelas IKLP memakai interval sama (0,33 dan 0,67). Status kosong tidak dinilai buruk; bobot indikator tanpa data dikeluarkan dan bobot yang tersedia dinormalisasi ulang.</p>
-=======
-              <div class="table-wrap"><table><thead><tr><th>PERINGKAT · BLOK</th><th>SAMPAH<br>BAIK</th><th>CAKUPAN</th><th>DRAINASE</th><th>POHON</th><th>JALAN</th><th>IKLP</th></tr></thead><tbody id="ranking-body"></tbody></table></div>
-              <p class="table-note">Nilai indikator 0–1. Bobot sampah 0,30 dibagi setara antara persentase tong sampah baik dan cakupan layanan. Jalur KML/ZIP tanpa status tidak dianggap buruk; blok tanpa status jalan memakai rasio dari kondisi jalan yang tersedia.</p>
->>>>>>> himmel/main
             </div>
             <div class="analysis-bottom-grid"><article class="insight-card"><p class="eyebrow">KESIMPULAN OTOMATIS</p><div id="conclusion-content"><p>Jalankan perhitungan IKLP untuk melihat ringkasan hasil dan rekomendasi.</p></div></article>
               <article class="insight-card"><p class="eyebrow">AREA BELUM TERLAYANI</p><div id="coverage-content"><p>Jalankan analisis buffer untuk menghitung luas blok yang belum terjangkau tong sampah baik.</p></div></article></div>
