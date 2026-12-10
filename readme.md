@@ -25,11 +25,19 @@ Konfigurasi Vite memakai `base: '/Project-SIG-Kualitas-Lingkungan/'` agar aset h
 - Layer vektor terpisah untuk Blok, Kawasan, Jalan, Drainase, Tong sampah, Pohon, dan Tempat masuk, beserta layer IKLP, cakupan, rekomendasi, dan hotspot.
 - Simbol peta memakai ikon gambar sesuai jenis fasilitas; klik fitur untuk membuka popup detail/foto dan panel kanan yang merangkum perumahan atau blok terkait.
 - Panel kanan menampilkan jumlah fitur survei, kondisi baik/perlu perhatian, komposisi jenis data, serta atribut fitur terpilih. Filter kondisi dan blok, legenda dinamis, query blok / gambar poligon, dan penghitung fitur juga tersedia.
+<<<<<<< HEAD
 - IKLP memakai weighted overlay dengan bobot awal penyesuaian kelompok: persampahan 0,40; drainase 0,40; pohon 0,20. Skor kondisi buruk 0/1/3/5 mengadaptasi aspek persampahan dan drainase pada Permen PUPR No. 14/PRT/M/2018; persentase area blok di luar buffer tong sampah baik dan titik drainase buruk dipetakan pada rentang <25%, 25–50%, >50–75%, dan >75%, lalu dibalik menjadi skor kualitas 0–1 (`1 − skor dampak/5`). Skor pohon 1–3 mengadaptasi Farizki & Anurogo (2017); karena batas kepadatan spesifik tidak tersedia di aplikasi, kerapatan pohon sementara dibagi ke tiga interval sama relatif terhadap kepadatan tertinggi pada data saat ini, lalu dinormalisasi ke 0–1. Indikator jalan tetap ditampilkan pada peta tetapi tidak dimasukkan dalam IKLP. Bobot indikator tanpa data dikeluarkan dan bobot indikator yang tersedia dinormalisasi ulang per blok. Kelas IKLP memakai interval sama dengan batas 1/3 dan 2/3; skor lebih tinggi berarti kualitas lebih baik.
 - Buffer layanan memakai tong sampah berkondisi Baik. Luas dihitung Turf.js dalam satuan meter geodesik; cakupan berpotongan dengan geometri blok, bukan hanya hubungan titik-di-dalam-poligon. Titik fasilitas memakai atribut blok yang tersedia; titik Jondul Lama ditautkan ke blok yang memuatnya atau, bila di luar poligon, ke blok terdekat.
 - Hotspot memakai titik drainase dan tong sampah buruk. Drainase buruk di elevasi di bawah rata-rata drainase diberi penanda prioritas tinggi.
 
 Status kondisi yang kosong tidak diperlakukan sebagai kondisi buruk; bobot indikator yang tidak memiliki data dikeluarkan dari skor blok. Bobot awal merupakan penyesuaian kelompok, bukan hasil AHP. Skor pohon memakai kelas relatif sementara karena batas kepadatan 1–3 spesifik dari referensi belum dimasukkan; hasilnya bergantung pada kepadatan pohon maksimum dalam data yang dianalisis. Buffer 50 m adalah nilai awal yang dapat diubah, sehingga jarak yang dipakai perlu dicatat ketika membandingkan hasil.
+=======
+- Weighted overlay empat bobot (sampah 0,30; drainase 0,30; jalan 0,25; pohon 0,15). Bobot dinormalisasi otomatis. Indikator sampah yang diberi bobot 0,30 merupakan rata-rata % tong sampah baik dan cakupan layanan blok; tabel menampilkan kedua nilai mentahnya. Kerapatan pohon diskalakan terhadap blok berkepadatan tertinggi.
+- Buffer layanan memakai tong sampah berkondisi Baik. Luas dihitung Turf.js dalam satuan meter geodesik; cakupan berpotongan dengan geometri blok, bukan hanya hubungan titik-di-dalam-poligon. Titik fasilitas memakai atribut blok yang tersedia; titik Jondul Lama ditautkan ke blok yang memuatnya atau, bila di luar poligon, ke blok terdekat.
+- Hotspot memakai titik drainase dan tong sampah buruk. Drainase buruk di elevasi di bawah rata-rata drainase diberi penanda prioritas tinggi.
+
+Jika seluruh jalan tidak memiliki atribut blok atau seluruhnya berstatus Baik, skor jalan yang sama diterapkan ke setiap blok; indikator tersebut memang tidak membedakan blok.
+>>>>>>> himmel/main
 
 ## Sumber data dan penggantian ke API
 
