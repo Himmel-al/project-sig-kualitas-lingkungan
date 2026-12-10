@@ -1,0 +1,1312 @@
+{
+  "type": "FeatureCollection",
+  "name": "kembang_sari",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                101.423484901843,
+                0.567566381181753
+              ],
+              [
+                101.423297150204,
+                0.567540117271169
+              ],
+              [
+                101.423290609193,
+                0.566847111077288
+              ],
+              [
+                101.423522366448,
+                0.56685380580881
+              ],
+              [
+                101.423484558452,
+                0.567564336759854
+              ],
+              [
+                101.423496836588,
+                0.567555933159634
+              ],
+              [
+                101.423484901843,
+                0.567566381181753
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                101.423560150854,
+                0.567572155161422
+              ],
+              [
+                101.423742461859,
+                0.567595545101473
+              ],
+              [
+                101.423814637272,
+                0.56683316157719
+              ],
+              [
+                101.423613698687,
+                0.566851193513554
+              ],
+              [
+                101.423550671539,
+                0.567568231436565
+              ],
+              [
+                101.423550671539,
+                0.567568231436565
+              ],
+              [
+                101.423560150854,
+                0.567572155161422
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Perumahan Kembang Sari",
+        "blok": "Perumahan Kembang Sari",
+        "kondisi": null,
+        "skor": null,
+        "kode": "KMS",
+        "perumahan": "Kembang Sari",
+        "subarea_nama": "Area 3; Area 3 (1)",
+        "luas_ha": 0.3635,
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/subarea.geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.423290609193,
+              0.566847111077288
+            ],
+            [
+              101.423814637272,
+              0.56683316157719
+            ],
+            [
+              101.423742461859,
+              0.567595545101473
+            ],
+            [
+              101.423484901843,
+              0.567566381181753
+            ],
+            [
+              101.423297150204,
+              0.567540117271169
+            ],
+            [
+              101.423290609193,
+              0.566847111077288
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Kawasan",
+        "nama": "Perumahan Kembang Sari",
+        "blok": "Perumahan Kembang Sari",
+        "kondisi": null,
+        "kode": "KMS",
+        "perumahan": "Kembang Sari",
+        "luas_ha": 0.4387,
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/kawasan.geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423516875249,
+          0.567630325410929
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS01",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:06:05+07:00",
+        "nama": "Tong sampah 1",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 6.85233020782471,
+        "photo": "photos/survey/kembang-sari/Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423348908258,
+          0.567610673576235
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS02",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T12:07:02+07:00",
+        "nama": "Tong sampah 2",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 5.71371459960938,
+        "photo": "photos/survey/kembang-sari/1_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.42319771395,
+          0.567225396796649
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS03",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:14:55+07:00",
+        "nama": "Tong sampah 3",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 6.50034189224243,
+        "photo": "photos/survey/kembang-sari/Tong sampah .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423514339179,
+          0.566791007146476
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS04",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:16:12+07:00",
+        "nama": "Tong sampah 4",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 7.58336448669434,
+        "photo": "photos/survey/kembang-sari/Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423552441913,
+          0.566907767810212
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS05",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:18:05+07:00",
+        "nama": "Tong sampah 5",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.36928462982178,
+        "photo": "photos/survey/kembang-sari/2_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423580714581,
+          0.567033692675423
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS06",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:36:03+07:00",
+        "nama": "Tong sampah 6",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.7811450958252,
+        "photo": "photos/survey/kembang-sari/3_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423534010672,
+          0.567041944843265
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS07",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:38:08+07:00",
+        "nama": "Tong sampah 7",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.4448766708374,
+        "photo": "photos/survey/kembang-sari/4_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423522663173,
+          0.567111557141547
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS08",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:40:30+07:00",
+        "nama": "Tong sampah 8",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.36317443847656,
+        "photo": "photos/survey/kembang-sari/5_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423572688545,
+          0.567156901282919
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS09",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:41:17+07:00",
+        "nama": "Tong sampah 9",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.72335720062256,
+        "photo": "photos/survey/kembang-sari/6_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423562043152,
+          0.567221404381938
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS10",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:42:23+07:00",
+        "nama": "Tong sampah 10",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "photo": "photos/survey/kembang-sari/1_Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423499857717,
+          0.567450482251829
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS11",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:44:58+07:00",
+        "nama": "Tong sampah 11",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 7.37723922729492,
+        "photo": "photos/survey/kembang-sari/7_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423649699922,
+          0.567603939968997
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS12",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T12:46:16+07:00",
+        "nama": "Tong sampah 12",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 7.76473569869995,
+        "photo": "photos/survey/kembang-sari/8_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.42380358641,
+          0.567543285646387
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS13",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:48:10+07:00",
+        "nama": "Tong sampah 13",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.53708267211914,
+        "photo": "photos/survey/kembang-sari/9_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423768568906,
+          0.567472031080705
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS14",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:50:06+07:00",
+        "nama": "Tong sampah 14",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.66753578186035,
+        "photo": "photos/survey/kembang-sari/2_Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423821226266,
+          0.567390725916354
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS15",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:51:01+07:00",
+        "nama": "Tong sampah 15",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 9.14980125427246,
+        "photo": "photos/survey/kembang-sari/10_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423785715761,
+          0.567335130511008
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS16",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:53:48+07:00",
+        "nama": "Tong sampah 16",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 9.22210693359375,
+        "photo": "photos/survey/kembang-sari/11_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.42384899914,
+          0.567180179053763
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS17",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:55:32+07:00",
+        "nama": "Tong sampah 17",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 9.85639667510986,
+        "photo": "photos/survey/kembang-sari/12_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423672941561,
+          0.56683492688277
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS18",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:58:10+07:00",
+        "nama": "Tong sampah 18",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.43406295776367,
+        "photo": "photos/survey/kembang-sari/3_Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423229717804,
+          0.567509678132375
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS19",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:11:38+07:00",
+        "nama": "Tong sampah 19",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 5.60513925552368,
+        "photo": "photos/survey/kembang-sari/4_Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423570870838,
+          0.567090814228154
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS20",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T12:38:55+07:00",
+        "nama": "Tong sampah 20",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 8.71026992797852,
+        "photo": "photos/survey/kembang-sari/1_Tong sampah .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423556496573,
+          0.567305760350064
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS21",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:43:57+07:00",
+        "nama": "Tong sampah 21",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "photo": "photos/survey/kembang-sari/2_Tong sampah .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423785459761,
+          0.567234053234262
+        ]
+      },
+      "properties": {
+        "id": "KMS-TS22",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:55:01+07:00",
+        "nama": "Tong sampah 22",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/sampah.geojson",
+        "elevasi_m": 9.58506393432617,
+        "photo": "photos/survey/kembang-sari/5_Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423543440695,
+          0.566973715553043
+        ]
+      },
+      "properties": {
+        "id": "KMS-DR01",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Drainase",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:23:58+07:00",
+        "nama": "Drainase 1",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/drainase.geojson",
+        "elevasi_m": 8.51277256011963,
+        "photo": "photos/survey/kembang-sari/Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423744514075,
+          0.56760893979256
+        ]
+      },
+      "properties": {
+        "id": "KMS-DR02",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Drainase",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T12:47:25+07:00",
+        "nama": "Drainase 2",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/drainase.geojson",
+        "elevasi_m": 8.08806705474854,
+        "photo": "photos/survey/kembang-sari/Drainase (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423787087477,
+          0.567348579071734
+        ]
+      },
+      "properties": {
+        "id": "KMS-DR03",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Drainase",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T12:52:40+07:00",
+        "nama": "Drainase 3",
+        "blok": "Perumahan Kembang Sari",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/drainase.geojson",
+        "elevasi_m": 9.17862987518311,
+        "photo": "photos/survey/kembang-sari/1_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423385292023,
+          0.567619819974671
+        ]
+      },
+      "properties": {
+        "id": "KMS-PH01",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T12:09:56+07:00",
+        "nama": "Pohon 1",
+        "blok": "Perumahan Kembang Sari",
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/pohon.geojson",
+        "elevasi_m": 5.94275045394897,
+        "photo": "photos/survey/kembang-sari/Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.42329555137,
+          0.567609710574784
+        ]
+      },
+      "properties": {
+        "id": "KMS-PH02",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T12:10:33+07:00",
+        "nama": "Pohon 2",
+        "blok": "Perumahan Kembang Sari",
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/pohon.geojson",
+        "elevasi_m": 5.52274703979492,
+        "photo": "photos/survey/kembang-sari/1_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423564105245,
+          0.5672289806413
+        ]
+      },
+      "properties": {
+        "id": "KMS-PH03",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T12:43:10+07:00",
+        "nama": "Pohon 3",
+        "blok": "Perumahan Kembang Sari",
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/pohon.geojson",
+        "photo": "photos/survey/kembang-sari/Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423879003682,
+          0.566786346406212
+        ]
+      },
+      "properties": {
+        "id": "KMS-PH04",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T12:57:00+07:00",
+        "nama": "Pohon 4",
+        "blok": "Perumahan Kembang Sari",
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/pohon.geojson",
+        "elevasi_m": 8.82610702514648,
+        "photo": "photos/survey/kembang-sari/Pohon .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.423716994578,
+          0.566789126226092
+        ]
+      },
+      "properties": {
+        "id": "KMS-PH05",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:01:02+07:00",
+        "nama": "Pohon 5",
+        "blok": "Perumahan Kembang Sari",
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/pohon.geojson",
+        "elevasi_m": 8.26288890838623,
+        "photo": "photos/survey/kembang-sari/2_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.42349,
+            0.56768
+          ],
+          [
+            101.423475,
+            0.5677
+          ],
+          [
+            101.423481666667,
+            0.567676666666667
+          ],
+          [
+            101.423501666667,
+            0.567666666666667
+          ],
+          [
+            101.423496666667,
+            0.567638333333333
+          ],
+          [
+            101.423466666667,
+            0.56762
+          ],
+          [
+            101.42343,
+            0.567606666666667
+          ],
+          [
+            101.423381666667,
+            0.567601666666667
+          ],
+          [
+            101.423335,
+            0.567593333333333
+          ],
+          [
+            101.42329,
+            0.56758
+          ],
+          [
+            101.423256666667,
+            0.56755
+          ],
+          [
+            101.42325,
+            0.567486666666667
+          ],
+          [
+            101.423245,
+            0.567436666666667
+          ],
+          [
+            101.423245,
+            0.567376666666667
+          ],
+          [
+            101.423245,
+            0.567325
+          ],
+          [
+            101.423245,
+            0.567283333333333
+          ],
+          [
+            101.423246666667,
+            0.567245
+          ],
+          [
+            101.42325,
+            0.567208333333333
+          ],
+          [
+            101.423251666667,
+            0.567163333333333
+          ],
+          [
+            101.423255,
+            0.567098333333333
+          ],
+          [
+            101.423261666667,
+            0.567036666666667
+          ],
+          [
+            101.42326,
+            0.566988333333333
+          ],
+          [
+            101.42326,
+            0.566945
+          ],
+          [
+            101.423265,
+            0.566901666666667
+          ],
+          [
+            101.42327,
+            0.566863333333333
+          ],
+          [
+            101.42328,
+            0.566816666666667
+          ],
+          [
+            101.423301666667,
+            0.5668
+          ],
+          [
+            101.423336666667,
+            0.566791666666667
+          ],
+          [
+            101.423361666667,
+            0.566796666666667
+          ],
+          [
+            101.423383333333,
+            0.566801666666667
+          ],
+          [
+            101.423416666667,
+            0.566803333333333
+          ],
+          [
+            101.423463333333,
+            0.566806666666667
+          ],
+          [
+            101.423508333333,
+            0.566811666666667
+          ],
+          [
+            101.423531666667,
+            0.566825
+          ],
+          [
+            101.42355,
+            0.566841666666667
+          ],
+          [
+            101.42356,
+            0.566871666666667
+          ],
+          [
+            101.423558333333,
+            0.5669
+          ],
+          [
+            101.423561666667,
+            0.566935
+          ],
+          [
+            101.423563333333,
+            0.566963333333333
+          ],
+          [
+            101.423561666667,
+            0.566986666666667
+          ],
+          [
+            101.423558333333,
+            0.567018333333333
+          ],
+          [
+            101.423553333333,
+            0.567036666666667
+          ],
+          [
+            101.423556666667,
+            0.567058333333333
+          ],
+          [
+            101.423556666667,
+            0.567081666666667
+          ],
+          [
+            101.423561666667,
+            0.567105
+          ],
+          [
+            101.423565,
+            0.567128333333333
+          ],
+          [
+            101.423566666667,
+            0.567155
+          ],
+          [
+            101.423571666667,
+            0.567186666666667
+          ],
+          [
+            101.423568333333,
+            0.567223333333333
+          ],
+          [
+            101.423561666667,
+            0.56726
+          ],
+          [
+            101.423555,
+            0.567308333333333
+          ],
+          [
+            101.423548333333,
+            0.56737
+          ],
+          [
+            101.423533333333,
+            0.567426666666667
+          ],
+          [
+            101.42352,
+            0.56749
+          ],
+          [
+            101.423515,
+            0.567546666666667
+          ],
+          [
+            101.423523333333,
+            0.567586666666667
+          ],
+          [
+            101.423545,
+            0.567598333333333
+          ],
+          [
+            101.423578333333,
+            0.567605
+          ],
+          [
+            101.423616666667,
+            0.56761
+          ],
+          [
+            101.423656666667,
+            0.567613333333333
+          ],
+          [
+            101.423705,
+            0.56762
+          ],
+          [
+            101.423751666667,
+            0.567616666666667
+          ],
+          [
+            101.423775,
+            0.567596666666667
+          ],
+          [
+            101.42379,
+            0.56758
+          ],
+          [
+            101.423785,
+            0.567556666666667
+          ],
+          [
+            101.423791666667,
+            0.56753
+          ],
+          [
+            101.423803333333,
+            0.5675
+          ],
+          [
+            101.423808333333,
+            0.567455
+          ],
+          [
+            101.423811666667,
+            0.567398333333333
+          ],
+          [
+            101.42382,
+            0.56734
+          ],
+          [
+            101.42382,
+            0.567293333333333
+          ],
+          [
+            101.423811666667,
+            0.567253333333333
+          ],
+          [
+            101.42381,
+            0.567206666666667
+          ],
+          [
+            101.42381,
+            0.567156666666667
+          ],
+          [
+            101.423808333333,
+            0.567108333333333
+          ],
+          [
+            101.42382,
+            0.567055
+          ],
+          [
+            101.423835,
+            0.566991666666667
+          ],
+          [
+            101.423851666667,
+            0.566933333333333
+          ],
+          [
+            101.423863333333,
+            0.566893333333333
+          ],
+          [
+            101.423866666667,
+            0.566856666666667
+          ],
+          [
+            101.423868333333,
+            0.566835
+          ],
+          [
+            101.423853333333,
+            0.56682
+          ],
+          [
+            101.423816666667,
+            0.566811666666667
+          ],
+          [
+            101.423768333333,
+            0.566815
+          ],
+          [
+            101.423713333333,
+            0.56682
+          ],
+          [
+            101.423661666667,
+            0.566826666666667
+          ],
+          [
+            101.423608333333,
+            0.566836666666667
+          ],
+          [
+            101.423573333333,
+            0.56686
+          ],
+          [
+            101.423555,
+            0.566891666666667
+          ],
+          [
+            101.423558333333,
+            0.566938333333333
+          ],
+          [
+            101.42355,
+            0.567001666666667
+          ],
+          [
+            101.423541666667,
+            0.567071666666667
+          ],
+          [
+            101.423541666667,
+            0.56715
+          ],
+          [
+            101.423535,
+            0.567218333333333
+          ],
+          [
+            101.423536666667,
+            0.567275
+          ],
+          [
+            101.423536666667,
+            0.567328333333333
+          ],
+          [
+            101.423538333333,
+            0.567393333333333
+          ],
+          [
+            101.423531666667,
+            0.567473333333333
+          ],
+          [
+            101.423515,
+            0.56753
+          ],
+          [
+            101.423491666667,
+            0.567586666666667
+          ],
+          [
+            101.423478333333,
+            0.567623333333333
+          ],
+          [
+            101.423475,
+            0.567643333333333
+          ]
+        ]
+      },
+      "properties": {
+        "id": "KMS-RJ01",
+        "perumahan": "Kembang Sari",
+        "kode": "KMS",
+        "nama": "Ruas Jalan Kembang Sari 1",
+        "jalur_asli": "Jalur 7",
+        "panjang_m": 478.3,
+        "n_titik": 102,
+        "jenis": "Jalan",
+        "blok": "Perumahan Kembang Sari",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Kembang Sari",
+        "sumber_data": "GeoJSON_Kembang_Sari.zip/jalan.geojson"
+      }
+    }
+  ]
+}

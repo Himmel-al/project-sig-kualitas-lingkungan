@@ -1,0 +1,1610 @@
+{
+  "type": "FeatureCollection",
+  "name": "jondul_lama",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.46942344439,
+          0.531142807360147
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 1",
+        "blok": "Jondul - Blok GG",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 7.81029319763184,
+        "nama_blok": "Blok GG",
+        "photo": "photos/survey/jondul-lama/Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.469249188751,
+          0.530950980830479
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 2",
+        "blok": "Jondul - Blok FF",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 7.06312465667725,
+        "nama_blok": "Blok FF",
+        "photo": "photos/survey/jondul-lama/1_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.469150709277,
+          0.530981777874077
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 3",
+        "blok": "Jondul - Blok FF",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.4502067565918,
+        "nama_blok": "Blok FF",
+        "photo": "photos/survey/jondul-lama/2_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468592708497,
+          0.531237059382697
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 4",
+        "blok": "Jondul - Blok FF",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.48033666610718,
+        "nama_blok": "Blok FF",
+        "photo": "photos/survey/jondul-lama/3_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468146262836,
+          0.531171385845421
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 5",
+        "blok": "Jondul - Blok A",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.45646476745605,
+        "nama_blok": "Blok A",
+        "photos": [
+          "photos/survey/jondul-lama/4_Drainase.jpg",
+          "photos/survey/jondul-lama/Drainase (1).jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468526606938,
+          0.529561143201447
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 6",
+        "blok": "Jondul - Blok E",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.59652519226074,
+        "nama_blok": "Blok E",
+        "photo": "photos/survey/jondul-lama/5_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.467735065155,
+          0.528197154192287
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 7",
+        "blok": "Jondul - Blok L",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.50975513458252,
+        "nama_blok": "Blok L",
+        "photo": "photos/survey/jondul-lama/6_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.467376469095,
+          0.528291018454014
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 8",
+        "blok": "Jondul - Blok L",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 7.22463321685791,
+        "nama_blok": "Blok L",
+        "photo": "photos/survey/jondul-lama/7_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.467123970646,
+          0.52835017306956
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 9",
+        "blok": "Jondul - Blok L",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 7.64629411697388,
+        "nama_blok": "Blok L",
+        "photo": "photos/survey/jondul-lama/8_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466584608505,
+          0.528516746312006
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 10",
+        "blok": "Jondul - Blok L",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.46523189544678,
+        "nama_blok": "Blok L",
+        "photo": "photos/survey/jondul-lama/9_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466260812645,
+          0.528640039583348
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 11",
+        "blok": "Jondul - Blok I",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.56065130233765,
+        "nama_blok": "Blok I",
+        "photo": "photos/survey/jondul-lama/10_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466531635448,
+          0.529885375401209
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 12",
+        "blok": "Jondul - Blok J",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.77163124084473,
+        "nama_blok": "Blok J",
+        "photo": "photos/survey/jondul-lama/11_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.467033189775,
+          0.531492961255634
+        ]
+      },
+      "properties": {
+        "jenis": "Drainase",
+        "nama": "Drainase 13",
+        "blok": "Jondul - Blok K",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di dalam blok",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.30585622787476,
+        "nama_blok": "Blok K",
+        "photo": "photos/survey/jondul-lama/12_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468728060084,
+          0.530967948695278
+        ]
+      },
+      "properties": {
+        "jenis": "Pohon",
+        "nama": "Pohon 1",
+        "blok": "Jondul - Blok FF",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.68864631652832,
+        "nama_blok": "Blok FF",
+        "photo": "photos/survey/jondul-lama/Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468275735396,
+          0.531033533350999
+        ]
+      },
+      "properties": {
+        "jenis": "Pohon",
+        "nama": "Pohon 2",
+        "blok": "Jondul - Blok A",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.48663234710693,
+        "nama_blok": "Blok A",
+        "photo": "photos/survey/jondul-lama/1_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466336534105,
+          0.52852143214747
+        ]
+      },
+      "properties": {
+        "jenis": "Pohon",
+        "nama": "Pohon 3",
+        "blok": "Jondul - Blok I",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 5.55626583099365,
+        "nama_blok": "Blok I",
+        "photo": "photos/survey/jondul-lama/2_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466302272843,
+          0.529274213286748
+        ]
+      },
+      "properties": {
+        "jenis": "Pohon",
+        "nama": "Pohon 4",
+        "blok": "Jondul - Blok I",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 5.69898557662964,
+        "nama_blok": "Blok I",
+        "photo": "photos/survey/jondul-lama/3_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466688952169,
+          0.53094568414024
+        ]
+      },
+      "properties": {
+        "jenis": "Pohon",
+        "nama": "Pohon 5",
+        "blok": "Jondul - Blok K",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 2.85670447349548,
+        "nama_blok": "Blok K",
+        "photo": "photos/survey/jondul-lama/4_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.469453989984,
+          0.531206731929488
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 1",
+        "blok": "Jondul - Blok GG",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 7.76956224441528,
+        "nama_blok": "Blok GG",
+        "photo": "photos/survey/jondul-lama/Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468529722322,
+          0.53071051850905
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 2",
+        "blok": "Jondul - Blok B",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.73513317108154,
+        "nama_blok": "Blok B",
+        "photo": "photos/survey/jondul-lama/1_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468563454163,
+          0.530478985698131
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 3",
+        "blok": "Jondul - Blok B",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 5.95122718811035,
+        "nama_blok": "Blok B",
+        "photo": "photos/survey/jondul-lama/2_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.468079128707,
+          0.528804444484434
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 4",
+        "blok": "Jondul - Blok G",
+        "kondisi": "Buruk",
+        "skor": 0,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.61113691329956,
+        "nama_blok": "Blok G",
+        "photo": "photos/survey/jondul-lama/3_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.467945962023,
+          0.528186234796176
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 5",
+        "blok": "Jondul - Blok H",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 5.58014488220215,
+        "nama_blok": "Blok H",
+        "photo": "photos/survey/jondul-lama/4_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466325148726,
+          0.529419105807536
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 6",
+        "blok": "Jondul - Blok I",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 6.13824558258057,
+        "nama_blok": "Blok I",
+        "photo": "photos/survey/jondul-lama/5_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.466568435287,
+          0.530257277240177
+        ]
+      },
+      "properties": {
+        "jenis": "Tong sampah",
+        "nama": "Tong sampah 7",
+        "blok": "Jondul - Blok J",
+        "kondisi": "Baik",
+        "skor": 1,
+        "lokasi_blok": "di luar blok (blok terdekat)",
+        "sumber_data": "Perumahan Jondul Lama.kmz",
+        "elevasi_m": 4.52733564376831,
+        "nama_blok": "Blok J",
+        "photo": "photos/survey/jondul-lama/6_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                101.466941780812,
+                0.531731101066341
+              ],
+              [
+                101.466477436355,
+                0.531812980463505
+              ],
+              [
+                101.465377674601,
+                0.529153821798884
+              ],
+              [
+                101.465377562806,
+                0.528916521100877
+              ],
+              [
+                101.465348497531,
+                0.528046413748424
+              ],
+              [
+                101.465401393758,
+                0.527774202874589
+              ],
+              [
+                101.466054752525,
+                0.527956535322825
+              ],
+              [
+                101.466373919448,
+                0.52660895077128
+              ],
+              [
+                101.46679139276,
+                0.526471644426301
+              ],
+              [
+                101.467206378615,
+                0.526561852515846
+              ],
+              [
+                101.467333261068,
+                0.526800943592051
+              ],
+              [
+                101.467947846152,
+                0.527006822936934
+              ],
+              [
+                101.468425296975,
+                0.527198577433463
+              ],
+              [
+                101.468502943194,
+                0.527467377285974
+              ],
+              [
+                101.468230768804,
+                0.527974364029136
+              ],
+              [
+                101.468166240677,
+                0.528415521857611
+              ],
+              [
+                101.468230624493,
+                0.528866784745775
+              ],
+              [
+                101.469256569632,
+                0.528813257571541
+              ],
+              [
+                101.469611562234,
+                0.529131345227766
+              ],
+              [
+                101.470183951289,
+                0.530839852256969
+              ],
+              [
+                101.470121454876,
+                0.531521053981992
+              ],
+              [
+                101.469581087778,
+                0.531562905844656
+              ],
+              [
+                101.4694983832,
+                0.532040464290076
+              ],
+              [
+                101.468616707903,
+                0.532148742223223
+              ],
+              [
+                101.468488952137,
+                0.532516000537175
+              ],
+              [
+                101.468132548877,
+                0.532473090600034
+              ],
+              [
+                101.467933757116,
+                0.532080767915436
+              ],
+              [
+                101.467920049924,
+                0.53169244812694
+              ],
+              [
+                101.467245177838,
+                0.53174361412739
+              ],
+              [
+                101.467155034917,
+                0.531742034798332
+              ],
+              [
+                101.466941780812,
+                0.531731101066341
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Kawasan",
+        "nama": "Perumahan Jondul Lama",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "Perumahan Jondul Lama.kmz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.46697224897274,
+            0.5300390427625772
+          ],
+          [
+            101.46854085241722,
+            0.5296322177658621
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 1",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines7.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.46705813792215,
+            0.5303780635727602
+          ],
+          [
+            101.46873523267116,
+            0.5299531574877197
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 2",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines6.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.4671530678136,
+            0.5307532465810438
+          ],
+          [
+            101.46859057759846,
+            0.5303961446821028
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 3",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines5.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.4672679378606,
+            0.5314121510213906
+          ],
+          [
+            101.46666849393287,
+            0.5290782458898637
+          ],
+          [
+            101.46654095267164,
+            0.5286127401164106
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 4",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines4.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.46795028360812,
+            0.5281727414765461
+          ],
+          [
+            101.46653457560858,
+            0.5285425954077911
+          ],
+          [
+            101.46614557476185,
+            0.5286318704913532
+          ],
+          [
+            101.4664644279149,
+            0.5297669392988339
+          ],
+          [
+            101.46666849393287,
+            0.5305321541079344
+          ],
+          [
+            101.46689169113999,
+            0.531456788542657
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 5",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines3.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.4679949230497,
+            0.5314121510213906
+          ],
+          [
+            101.46885582656294,
+            0.5301049091845159
+          ],
+          [
+            101.4688303183107,
+            0.5299263590585355
+          ],
+          [
+            101.46832653032887,
+            0.5292185352941894
+          ],
+          [
+            101.46808420193256,
+            0.5288040438631529
+          ],
+          [
+            101.4679949230497,
+            0.5284979578655458
+          ],
+          [
+            101.46798216892357,
+            0.5283130309013419
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 6",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines2.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.46944139529084,
+            0.5312632377827073
+          ],
+          [
+            101.4693195223165,
+            0.5309562248264199
+          ],
+          [
+            101.46880859330865,
+            0.5309655992680565
+          ],
+          [
+            101.46874296939937,
+            0.5310101278656556
+          ],
+          [
+            101.46844063067454,
+            0.5314202596704806
+          ],
+          [
+            101.46647880849848,
+            0.5315746979047958
+          ],
+          [
+            101.46622303901358,
+            0.5316008550217173
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Jalan",
+        "nama": "Jalan 7",
+        "blok": "Perumahan Jondul Lama",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Jondul Lama",
+        "sumber_data": "lines.zip/lines.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.4673259774701,
+              0.5314805795935023
+            ],
+            [
+              101.46724159676054,
+              0.5311711969617435
+            ],
+            [
+              101.46827760436115,
+              0.5309227533220091
+            ],
+            [
+              101.46798695969491,
+              0.5314102653603769
+            ],
+            [
+              101.4673259774701,
+              0.5314805795935023
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok A",
+        "blok": "Jondul - Blok A",
+        "nama_blok": "Blok A",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-A",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok A.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46722284549178,
+              0.5311008827250941
+            ],
+            [
+              101.46714315259942,
+              0.530786812458288
+            ],
+            [
+              101.46858700029618,
+              0.5304258660125669
+            ],
+            [
+              101.46832448253315,
+              0.5308477514665332
+            ],
+            [
+              101.46722284549178,
+              0.5311008827250941
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok B",
+        "blok": "Jondul - Blok B",
+        "nama_blok": "Blok B",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-B",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok B.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46713846478224,
+              0.5307164982172748
+            ],
+            [
+              101.46706814752426,
+              0.530407115547273
+            ],
+            [
+              101.46878388861847,
+              0.5299664795966527
+            ],
+            [
+              101.46881670333886,
+              0.5300367938462023
+            ],
+            [
+              101.46880263988729,
+              0.5301258585611349
+            ],
+            [
+              101.46862450283376,
+              0.5303602393838157
+            ],
+            [
+              101.46713846478224,
+              0.5307164982172748
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok C",
+        "blok": "Jondul - Blok C",
+        "nama_blok": "Blok C",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-C",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok C.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46703533280389,
+              0.5303789898492368
+            ],
+            [
+              101.46696032772871,
+              0.5300508566960156
+            ],
+            [
+              101.46859168811339,
+              0.5296617845060767
+            ],
+            [
+              101.46875576171529,
+              0.5298914777295868
+            ],
+            [
+              101.46703533280389,
+              0.5303789898492368
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok D",
+        "blok": "Jondul - Blok D",
+        "nama_blok": "Blok D",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-D",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/Blok D.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46694463552834,
+              0.5300158446092478
+            ],
+            [
+              101.46686872078651,
+              0.5296658082669351
+            ],
+            [
+              101.46835749322386,
+              0.5292989026820818
+            ],
+            [
+              101.46858101996375,
+              0.5296109832958605
+            ],
+            [
+              101.46694463552834,
+              0.5300158446092478
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok E",
+        "blok": "Jondul - Blok E",
+        "nama_blok": "Blok E",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-E",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok E.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.4668476333582,
+              0.5295983313793902
+            ],
+            [
+              101.46677171861634,
+              0.5293115545991628
+            ],
+            [
+              101.46811709654135,
+              0.5289530836052309
+            ],
+            [
+              101.46831953585294,
+              0.5292314257905547
+            ],
+            [
+              101.4668476333582,
+              0.5295983313793902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok F",
+        "blok": "Jondul - Blok F",
+        "nama_blok": "Blok F",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-F",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok F.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.4667464137024,
+              0.529235643096295
+            ],
+            [
+              101.46665362901794,
+              0.528957300911162
+            ],
+            [
+              101.46799900694292,
+              0.5286072645091059
+            ],
+            [
+              101.46810444408437,
+              0.5288940413218894
+            ],
+            [
+              101.4667464137024,
+              0.529235643096295
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok G",
+        "blok": "Jondul - Blok G",
+        "nama_blok": "Blok G",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-G",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok G.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46664097656095,
+              0.528877172097974
+            ],
+            [
+              101.46655662684778,
+              0.528573526059672
+            ],
+            [
+              101.46793574465802,
+              0.5282234896359881
+            ],
+            [
+              101.46794417962936,
+              0.5285440049162711
+            ],
+            [
+              101.46664097656095,
+              0.528877172097974
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok H",
+        "blok": "Jondul - Blok H",
+        "nama_blok": "Blok H",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-H",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok H.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46647649462032,
+              0.5296953294050055
+            ],
+            [
+              101.46621501050952,
+              0.5286747414074265
+            ],
+            [
+              101.46650601701994,
+              0.5285946125905873
+            ],
+            [
+              101.46676750113075,
+              0.5296236352123054
+            ],
+            [
+              101.46647649462032,
+              0.5296953294050055
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok I",
+        "blok": "Jondul - Blok I",
+        "nama_blok": "Blok I",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-I",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok I.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46667049896061,
+              0.53045022703063
+            ],
+            [
+              101.46649336456296,
+              0.5297543716807136
+            ],
+            [
+              101.4667928060447,
+              0.5296826774887006
+            ],
+            [
+              101.46695728798538,
+              0.5303743155417059
+            ],
+            [
+              101.46667049896061,
+              0.53045022703063
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok J",
+        "blok": "Jondul - Blok J",
+        "nama_blok": "Blok J",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-J",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok J.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46694463552839,
+              0.5315172050818209
+            ],
+            [
+              101.46668736890324,
+              0.5305219212137503
+            ],
+            [
+              101.46698259289931,
+              0.5304375751158645
+            ],
+            [
+              101.46725251198144,
+              0.5314961185608544
+            ],
+            [
+              101.46694463552839,
+              0.5315172050818209
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok K",
+        "blok": "Jondul - Blok K",
+        "nama_blok": "Blok K",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-K",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok K.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46654183499653,
+              0.528510355742768
+            ],
+            [
+              101.46650662202508,
+              0.5281978539086932
+            ],
+            [
+              101.46798996844713,
+              0.5278105276700106
+            ],
+            [
+              101.46794155061139,
+              0.52814503669575
+            ],
+            [
+              101.46654183499653,
+              0.528510355742768
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok L",
+        "blok": "Jondul - Blok L",
+        "nama_blok": "Blok L",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-L",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok L.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46649781878222,
+              0.5281142266546628
+            ],
+            [
+              101.46650222040364,
+              0.5278017248006778
+            ],
+            [
+              101.46814842681863,
+              0.527361581317717
+            ],
+            [
+              101.46801637817572,
+              0.5277489075843631
+            ],
+            [
+              101.46649781878222,
+              0.5281142266546628
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok M",
+        "blok": "Jondul - Blok M",
+        "nama_blok": "Blok M",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-M",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok M.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46649341716079,
+              0.5277313018454941
+            ],
+            [
+              101.46647581067508,
+              0.5273879899275727
+            ],
+            [
+              101.46781830521134,
+              0.527053480861135
+            ],
+            [
+              101.46814842681863,
+              0.5271591153051125
+            ],
+            [
+              101.46816603330434,
+              0.5272955597925942
+            ],
+            [
+              101.46649341716079,
+              0.5277313018454941
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok N",
+        "blok": "Jondul - Blok N",
+        "nama_blok": "Blok N",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-N",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok N.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.46860575156494,
+              0.5312930749700536
+            ],
+            [
+              101.46878857643563,
+              0.5310118180241941
+            ],
+            [
+              101.46930892414454,
+              0.5310118180241941
+            ],
+            [
+              101.46941205612288,
+              0.5312930749700536
+            ],
+            [
+              101.46860575156494,
+              0.5312930749700536
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok FF",
+        "blok": "Jondul - Blok FF",
+        "nama_blok": "Blok FF",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-FF",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok FF.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.469486687975,
+              0.5312907276073183
+            ],
+            [
+              101.46926857805303,
+              0.5307091261265595
+            ],
+            [
+              101.47002832761456,
+              0.5305564557287954
+            ],
+            [
+              101.47015919356775,
+              0.531076262067653
+            ],
+            [
+              101.47015192323701,
+              0.5313270776980481
+            ],
+            [
+              101.469486687975,
+              0.5312907276073183
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Jondul - Blok GG",
+        "blok": "Jondul - Blok GG",
+        "nama_blok": "Blok GG",
+        "perumahan": "Perumahan Jondul Lama",
+        "kode": "JDL-GG",
+        "kondisi": null,
+        "skor": null,
+        "sumber_data": "output.zip/blok GG.json"
+      }
+    }
+  ]
+}

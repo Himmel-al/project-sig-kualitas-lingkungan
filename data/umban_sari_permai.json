@@ -1,0 +1,1420 @@
+{
+  "type": "FeatureCollection",
+  "name": "umban_sari_permai",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                101.402377077414,
+                0.581678454784368
+              ],
+              [
+                101.402159915512,
+                0.581791841229816
+              ],
+              [
+                101.402567768897,
+                0.582434111353162
+              ],
+              [
+                101.402770387157,
+                0.582341201363229
+              ],
+              [
+                101.402373411837,
+                0.581681560908739
+              ],
+              [
+                101.402373411837,
+                0.581681560908739
+              ],
+              [
+                101.402377077414,
+                0.581678454784368
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                101.402423060405,
+                0.581662774610006
+              ],
+              [
+                101.402602044725,
+                0.581574833159789
+              ],
+              [
+                101.402991737968,
+                0.582223132587911
+              ],
+              [
+                101.402805598082,
+                0.582306261114632
+              ],
+              [
+                101.402419150272,
+                0.581662443517088
+              ],
+              [
+                101.402419150272,
+                0.581662443517088
+              ],
+              [
+                101.402423060405,
+                0.581662774610006
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                101.402768877017,
+                0.581475966650967
+              ],
+              [
+                101.402945637931,
+                0.581351181113418
+              ],
+              [
+                101.403495731657,
+                0.581969326348855
+              ],
+              [
+                101.403319879564,
+                0.582062209559421
+              ],
+              [
+                101.402763283561,
+                0.581474951238759
+              ],
+              [
+                101.402763283561,
+                0.581474951238759
+              ],
+              [
+                101.402768877017,
+                0.581475966650967
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Blok",
+        "nama": "Perumahan Umban Sari Permai",
+        "blok": "Perumahan Umban Sari Permai",
+        "kondisi": null,
+        "skor": null,
+        "kode": "USP",
+        "perumahan": "Umban Sari Permai",
+        "subarea_nama": "Area 3; Area 4; Area 5",
+        "luas_ha": 0.6146,
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/subarea.geojson",
+        "photo": "photos/survey/umban-sari-permai/Area 4.jpg"
+      },
+      "photos": [
+        "photos/survey/umban-sari-permai/Area 4.jpg"
+      ]
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.402159915512,
+              0.581791841229816
+            ],
+            [
+              101.402945637931,
+              0.581351181113418
+            ],
+            [
+              101.403495731657,
+              0.581969326348855
+            ],
+            [
+              101.403319879564,
+              0.582062209559421
+            ],
+            [
+              101.402770387157,
+              0.582341201363229
+            ],
+            [
+              101.402567768897,
+              0.582434111353162
+            ],
+            [
+              101.402159915512,
+              0.581791841229816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "jenis": "Kawasan",
+        "nama": "Perumahan Umban Sari Permai",
+        "blok": "Perumahan Umban Sari Permai",
+        "kondisi": null,
+        "kode": "USP",
+        "perumahan": "Umban Sari Permai",
+        "luas_ha": 0.944,
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/kawasan.geojson"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402198072427,
+          0.581927961815105
+        ]
+      },
+      "properties": {
+        "id": "USP-TS01",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:12:27+07:00",
+        "nama": "Tong sampah 1",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 23.2117977142334,
+        "photo": "photos/survey/umban-sari-permai/Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402296738156,
+          0.582014485536838
+        ]
+      },
+      "properties": {
+        "id": "USP-TS02",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:14:36+07:00",
+        "nama": "Tong sampah 2",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 23.3713188171387,
+        "photo": "photos/survey/umban-sari-permai/1_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402455092189,
+          0.582335588457193
+        ]
+      },
+      "properties": {
+        "id": "USP-TS03",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:17:38+07:00",
+        "nama": "Tong sampah 3",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "photo": "photos/survey/umban-sari-permai/2_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403505646383,
+          0.581969152906631
+        ]
+      },
+      "properties": {
+        "id": "USP-TS04",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:20:05+07:00",
+        "nama": "Tong sampah 4",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 18.076265335083,
+        "photo": "photos/survey/umban-sari-permai/3_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403543245934,
+          0.581922878549411
+        ]
+      },
+      "properties": {
+        "id": "USP-TS05",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:21:26+07:00",
+        "nama": "Tong sampah 5",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 17.2612743377686,
+        "photo": "photos/survey/umban-sari-permai/Tanda tempat 1.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403441111747,
+          0.581876866276677
+        ]
+      },
+      "properties": {
+        "id": "USP-TS06",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:22:17+07:00",
+        "nama": "Tong sampah 6",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 19.0054950714111,
+        "photo": "photos/survey/umban-sari-permai/4_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403321011742,
+          0.581754443459426
+        ]
+      },
+      "properties": {
+        "id": "USP-TS07",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T13:23:28+07:00",
+        "nama": "Tong sampah 7",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 20.404712677002,
+        "photo": "photos/survey/umban-sari-permai/5_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403305065045,
+          0.581650774119033
+        ]
+      },
+      "properties": {
+        "id": "USP-TS08",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:24:49+07:00",
+        "nama": "Tong sampah 8",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 20.3635272979736,
+        "photo": "photos/survey/umban-sari-permai/6_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402948780189,
+          0.581345437735851
+        ]
+      },
+      "properties": {
+        "id": "USP-TS09",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:28:01+07:00",
+        "nama": "Tong sampah 9",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 23.8898315429688,
+        "photo": "photos/survey/umban-sari-permai/7_Tong sampah.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403079122588,
+          0.58141123884202
+        ]
+      },
+      "properties": {
+        "id": "USP-TS10",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:29:39+07:00",
+        "nama": "Tong sampah 10",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 22.9058876037598,
+        "photo": "photos/survey/umban-sari-permai/Tong sampah (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402605942384,
+          0.581958288099741
+        ]
+      },
+      "properties": {
+        "id": "USP-TS11",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Tong sampah",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:38:36+07:00",
+        "nama": "Tong sampah 11",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/sampah.geojson",
+        "elevasi_m": 22.9431266784668,
+        "photo": "photos/survey/umban-sari-permai/1_Tanda tempat 1.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40218675879,
+          0.581830807993403
+        ]
+      },
+      "properties": {
+        "id": "USP-DR01",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Drainase",
+        "kondisi": "Buruk",
+        "waktu": "2026-12-06T13:10:39+07:00",
+        "nama": "Drainase 1",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 0,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/drainase.geojson",
+        "elevasi_m": 23.078369140625,
+        "photo": "photos/survey/umban-sari-permai/Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402443620401,
+          0.581807173503734
+        ]
+      },
+      "properties": {
+        "id": "USP-DR02",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Drainase",
+        "kondisi": "Baik",
+        "waktu": "2026-12-06T13:39:32+07:00",
+        "nama": "Drainase 2",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": 1,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/drainase.geojson",
+        "elevasi_m": 21.7087917327881,
+        "photo": "photos/survey/umban-sari-permai/1_Drainase.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402472552568,
+          0.581640818444985
+        ]
+      },
+      "properties": {
+        "id": "USP-PH01",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:06:01+07:00",
+        "nama": "Pohon 1",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 21.2941131591797,
+        "photo": "photos/survey/umban-sari-permai/Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402438255918,
+          0.58166677094671
+        ]
+      },
+      "properties": {
+        "id": "USP-PH02",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:06:44+07:00",
+        "nama": "Pohon 2",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 21.2226543426514,
+        "photo": "photos/survey/umban-sari-permai/1_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40223647084,
+          0.581708290121128
+        ]
+      },
+      "properties": {
+        "id": "USP-PH03",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:08:59+07:00",
+        "nama": "Pohon 3",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 22.0985488891602,
+        "photo": "photos/survey/umban-sari-permai/2_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.4022288133,
+          0.581991921011386
+        ]
+      },
+      "properties": {
+        "id": "USP-PH04",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:13:55+07:00",
+        "nama": "Pohon 4",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 23.3262138366699,
+        "photo": "photos/survey/umban-sari-permai/Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402440373545,
+          0.582223421942372
+        ]
+      },
+      "properties": {
+        "id": "USP-PH05",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:15:59+07:00",
+        "nama": "Pohon 5",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 25.7949104309082,
+        "photo": "photos/survey/umban-sari-permai/3_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403456696366,
+          0.582009614398989
+        ]
+      },
+      "properties": {
+        "id": "USP-PH06",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:20:45+07:00",
+        "nama": "Pohon 6",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 19.2486896514893,
+        "photo": "photos/survey/umban-sari-permai/1_Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.403305204397,
+          0.581644585340443
+        ]
+      },
+      "properties": {
+        "id": "USP-PH07",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:24:21+07:00",
+        "nama": "Pohon 7",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 20.4249076843262,
+        "photo": "photos/survey/umban-sari-permai/4_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402680782674,
+          0.581527221862273
+        ]
+      },
+      "properties": {
+        "id": "USP-PH08",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:32:46+07:00",
+        "nama": "Pohon 8",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 22.6548194885254,
+        "photo": "photos/survey/umban-sari-permai/5_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402572855836,
+          0.581582595570045
+        ]
+      },
+      "properties": {
+        "id": "USP-PH09",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:33:36+07:00",
+        "nama": "Pohon 9",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "photo": "photos/survey/umban-sari-permai/2_Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402754955621,
+          0.581718015132585
+        ]
+      },
+      "properties": {
+        "id": "USP-PH10",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:34:25+07:00",
+        "nama": "Pohon 10",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 22.2723617553711,
+        "photo": "photos/survey/umban-sari-permai/6_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402799859772,
+          0.581800620140451
+        ]
+      },
+      "properties": {
+        "id": "USP-PH11",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:34:45+07:00",
+        "nama": "Pohon 11",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 22.9261302947998,
+        "photo": "photos/survey/umban-sari-permai/7_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402885599212,
+          0.581920687992474
+        ]
+      },
+      "properties": {
+        "id": "USP-PH12",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:35:35+07:00",
+        "nama": "Pohon 12",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 23.4739933013916,
+        "photo": "photos/survey/umban-sari-permai/8_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40266605986,
+          0.582207989022957
+        ]
+      },
+      "properties": {
+        "id": "USP-PH13",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:37:17+07:00",
+        "nama": "Pohon 13",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 26.4234886169434,
+        "photo": "photos/survey/umban-sari-permai/9_Pohon.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402239776806,
+          0.581915945277916
+        ]
+      },
+      "properties": {
+        "id": "USP-PH14",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:11:43+07:00",
+        "nama": "Pohon 14",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 22.8342056274414,
+        "photo": "photos/survey/umban-sari-permai/Pohon .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402391437184,
+          0.582242484097432
+        ]
+      },
+      "properties": {
+        "id": "USP-PH15",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:16:39+07:00",
+        "nama": "Pohon 15",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 25.7835674285889,
+        "photo": "photos/survey/umban-sari-permai/1_Pohon .jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.402856763207,
+          0.581341035988701
+        ]
+      },
+      "properties": {
+        "id": "USP-PH16",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "jenis": "Pohon",
+        "kondisi": null,
+        "waktu": "2026-12-06T13:30:57+07:00",
+        "nama": "Pohon 16",
+        "blok": "Perumahan Umban Sari Permai",
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/pohon.geojson",
+        "elevasi_m": 24.1581630706787,
+        "photo": "photos/survey/umban-sari-permai/3_Pohon (1).jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.402385,
+            0.581255
+          ],
+          [
+            101.402418333333,
+            0.581286666666667
+          ],
+          [
+            101.402448333333,
+            0.581328333333333
+          ],
+          [
+            101.402475,
+            0.581381666666667
+          ],
+          [
+            101.402508333333,
+            0.581431666666667
+          ],
+          [
+            101.40254,
+            0.581485
+          ],
+          [
+            101.402565,
+            0.58153
+          ],
+          [
+            101.402585,
+            0.581575
+          ],
+          [
+            101.402576666667,
+            0.581625
+          ],
+          [
+            101.402543333333,
+            0.581661666666667
+          ],
+          [
+            101.402491666667,
+            0.581671666666667
+          ],
+          [
+            101.40244,
+            0.581688333333333
+          ],
+          [
+            101.402365,
+            0.581696666666667
+          ],
+          [
+            101.402306666667,
+            0.581716666666667
+          ],
+          [
+            101.402253333333,
+            0.581753333333333
+          ],
+          [
+            101.402208333333,
+            0.581785
+          ],
+          [
+            101.402171666667,
+            0.581801666666667
+          ],
+          [
+            101.402143333333,
+            0.581825
+          ],
+          [
+            101.402143333333,
+            0.581863333333333
+          ],
+          [
+            101.402175,
+            0.581901666666667
+          ],
+          [
+            101.402206666667,
+            0.581935
+          ],
+          [
+            101.402233333333,
+            0.581975
+          ],
+          [
+            101.402261666667,
+            0.582006666666667
+          ],
+          [
+            101.402291666667,
+            0.582036666666667
+          ],
+          [
+            101.402308333333,
+            0.582073333333333
+          ],
+          [
+            101.402331666667,
+            0.582106666666667
+          ],
+          [
+            101.402351666667,
+            0.582145
+          ],
+          [
+            101.402373333333,
+            0.582181666666667
+          ],
+          [
+            101.402395,
+            0.582233333333333
+          ],
+          [
+            101.402411666667,
+            0.582275
+          ],
+          [
+            101.402448333333,
+            0.582323333333333
+          ],
+          [
+            101.402488333333,
+            0.582373333333333
+          ],
+          [
+            101.40254,
+            0.58242
+          ],
+          [
+            101.402585,
+            0.582446666666667
+          ],
+          [
+            101.402635,
+            0.582465
+          ],
+          [
+            101.402675,
+            0.582463333333333
+          ],
+          [
+            101.402716666667,
+            0.582425
+          ],
+          [
+            101.402761666667,
+            0.582381666666667
+          ],
+          [
+            101.402806666667,
+            0.58235
+          ],
+          [
+            101.402856666667,
+            0.582321666666667
+          ],
+          [
+            101.402903333333,
+            0.5823
+          ],
+          [
+            101.402941666667,
+            0.582285
+          ],
+          [
+            101.402978333333,
+            0.582271666666667
+          ],
+          [
+            101.403013333333,
+            0.582261666666667
+          ],
+          [
+            101.403061666667,
+            0.582248333333333
+          ],
+          [
+            101.403108333333,
+            0.582223333333333
+          ],
+          [
+            101.403158333333,
+            0.5822
+          ],
+          [
+            101.403206666667,
+            0.582173333333333
+          ],
+          [
+            101.40325,
+            0.582151666666667
+          ],
+          [
+            101.403285,
+            0.582128333333333
+          ],
+          [
+            101.403323333333,
+            0.58211
+          ],
+          [
+            101.403368333333,
+            0.582096666666667
+          ],
+          [
+            101.403408333333,
+            0.58208
+          ],
+          [
+            101.403456666667,
+            0.582063333333333
+          ],
+          [
+            101.403498333333,
+            0.582043333333333
+          ],
+          [
+            101.403546666667,
+            0.582031666666667
+          ],
+          [
+            101.403551666667,
+            0.581996666666667
+          ],
+          [
+            101.403515,
+            0.581958333333333
+          ],
+          [
+            101.40347,
+            0.581923333333333
+          ],
+          [
+            101.403438333333,
+            0.581883333333333
+          ],
+          [
+            101.403403333333,
+            0.581845
+          ],
+          [
+            101.403373333333,
+            0.581813333333333
+          ],
+          [
+            101.403348333333,
+            0.581788333333333
+          ],
+          [
+            101.403311666667,
+            0.581748333333333
+          ],
+          [
+            101.403278333333,
+            0.58171
+          ],
+          [
+            101.403251666667,
+            0.581678333333333
+          ],
+          [
+            101.403216666667,
+            0.581635
+          ],
+          [
+            101.403178333333,
+            0.581598333333333
+          ],
+          [
+            101.40314,
+            0.581563333333333
+          ],
+          [
+            101.403106666667,
+            0.581526666666667
+          ],
+          [
+            101.403071666667,
+            0.58149
+          ],
+          [
+            101.403031666667,
+            0.581451666666667
+          ],
+          [
+            101.402995,
+            0.581411666666667
+          ],
+          [
+            101.402961666667,
+            0.581363333333333
+          ],
+          [
+            101.402903333333,
+            0.581358333333333
+          ],
+          [
+            101.402853333333,
+            0.581375
+          ],
+          [
+            101.40281,
+            0.581388333333333
+          ],
+          [
+            101.402768333333,
+            0.581423333333333
+          ],
+          [
+            101.402735,
+            0.581456666666667
+          ],
+          [
+            101.402696666667,
+            0.581491666666667
+          ],
+          [
+            101.402665,
+            0.581526666666667
+          ],
+          [
+            101.402636666667,
+            0.581555
+          ],
+          [
+            101.402631666667,
+            0.581578333333333
+          ],
+          [
+            101.402635,
+            0.581606666666667
+          ],
+          [
+            101.402661666667,
+            0.581651666666667
+          ],
+          [
+            101.402695,
+            0.5817
+          ],
+          [
+            101.40274,
+            0.581758333333333
+          ],
+          [
+            101.402791666667,
+            0.581821666666667
+          ],
+          [
+            101.402838333333,
+            0.581888333333333
+          ],
+          [
+            101.402881666667,
+            0.581955
+          ],
+          [
+            101.402921666667,
+            0.582026666666667
+          ],
+          [
+            101.402956666667,
+            0.582093333333333
+          ],
+          [
+            101.402988333333,
+            0.582146666666667
+          ],
+          [
+            101.403015,
+            0.582198333333333
+          ],
+          [
+            101.403005,
+            0.582245
+          ],
+          [
+            101.402995,
+            0.582266666666667
+          ],
+          [
+            101.402975,
+            0.582286666666667
+          ],
+          [
+            101.402916666667,
+            0.582315
+          ],
+          [
+            101.40286,
+            0.582338333333333
+          ],
+          [
+            101.402818333333,
+            0.582341666666667
+          ],
+          [
+            101.402791666667,
+            0.582316666666667
+          ],
+          [
+            101.402768333333,
+            0.582276666666667
+          ],
+          [
+            101.402746666667,
+            0.582235
+          ],
+          [
+            101.402711666667,
+            0.58219
+          ],
+          [
+            101.402688333333,
+            0.582155
+          ],
+          [
+            101.402673333333,
+            0.582128333333333
+          ],
+          [
+            101.402651666667,
+            0.582106666666667
+          ],
+          [
+            101.402631666667,
+            0.582075
+          ],
+          [
+            101.402605,
+            0.582038333333333
+          ],
+          [
+            101.402571666667,
+            0.582
+          ],
+          [
+            101.40254,
+            0.581956666666667
+          ],
+          [
+            101.402515,
+            0.581915
+          ],
+          [
+            101.402488333333,
+            0.581866666666667
+          ],
+          [
+            101.402458333333,
+            0.581811666666667
+          ],
+          [
+            101.402433333333,
+            0.581765
+          ],
+          [
+            101.402431666667,
+            0.58172
+          ],
+          [
+            101.402453333333,
+            0.581675
+          ],
+          [
+            101.4025,
+            0.581643333333333
+          ],
+          [
+            101.402546666667,
+            0.581623333333333
+          ],
+          [
+            101.402593333333,
+            0.581601666666667
+          ],
+          [
+            101.402601666667,
+            0.581585
+          ],
+          [
+            101.402621666667,
+            0.581583333333333
+          ],
+          [
+            101.402638333333,
+            0.581593333333333
+          ],
+          [
+            101.402653333333,
+            0.581611666666667
+          ],
+          [
+            101.402671666667,
+            0.581616666666667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "USP-RJ01",
+        "perumahan": "Umban Sari Permai",
+        "kode": "USP",
+        "nama": "Ruas Jalan Umban Sari Permai 1",
+        "jalur_asli": "Jalur 7",
+        "panjang_m": 685.2,
+        "n_titik": 125,
+        "jenis": "Jalan",
+        "blok": "Perumahan Umban Sari Permai",
+        "kondisi": null,
+        "skor": null,
+        "lokasi_blok": "Perumahan Umban Sari Permai",
+        "sumber_data": "GeoJSON_Umban_Sari_Permai.zip/jalan.geojson"
+      }
+    }
+  ]
+}
