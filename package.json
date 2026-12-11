@@ -5,12 +5,14 @@
   "scripts": {
     "start": "vite",
     "build": "vite build",
-    "serve": "vite preview"
+    "serve": "vite preview",
+    "migrate:supabase": "node --env-file=.env.local scripts/migrate-supabase.js"
   },
   "devDependencies": {
     "vite": "^8.3.4"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "@turf/turf": "^7.4.0",
     "ol": "latest"
   }

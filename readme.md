@@ -116,6 +116,28 @@ WHERE jenis IN ('Drainase', 'Tong sampah')
 GROUP BY blok, jenis;
 ```
 
+## Setup Supabase
+
+1. Buat project baru di Supabase.
+2. Buka **SQL Editor**, jalankan seluruh isi `supabase.sql`, lalu pastikan fungsi `get_survey_geojson` dan `replace_survey_features` tersedia.
+3. Salin `Project URL`, `Publishable key` atau `Anon key`, dan `Service role key` dari **Project Settings > API Keys**.
+4. Salin `.env.example` menjadi `.env.local`, lalu isi semua nilai.
+5. Jalankan migrasi lokal:
+
+```bash
+npm run migrate:supabase
+```
+
+6. Jalankan aplikasi dan pastikan data dipakai dari Supabase:
+
+```bash
+npm run start
+```
+
+7. Untuk Vercel, tambahkan `VITE_SUPABASE_URL` dan `VITE_SUPABASE_ANON_KEY` pada **Project Settings > Environment Variables**. Jangan menambahkan `SUPABASE_SERVICE_ROLE_KEY` atau key lain ke variable yang memakai prefiks `VITE_`.
+
+Tanpa environment variable Supabase, aplikasi otomatis memakai JSON lokal sebagai fallback.
+
 ## Lisensi dan atribusi peta
 
 Basemap memerlukan koneksi internet. OpenStreetMap dan Esri World Imagery tetap mengikuti atribusi dan ketentuan penggunaan masing-masing penyedia. Indeks dan rekomendasi bersifat indikatif, bukan pengganti verifikasi lapangan.
