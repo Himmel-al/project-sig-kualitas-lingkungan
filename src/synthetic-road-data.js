@@ -53,3 +53,38 @@ export function applySyntheticRoadConditions(features, perumahan) {
     };
   });
 }
+
+export function applySyntheticEnvironmentalConditions(features, perumahan) {
+  const withRoadConditions = applySyntheticRoadConditions(features, perumahan);
+
+  if (perumahan !== 'Griya Padat Karya 3') {
+    return withRoadConditions;
+  }
+
+  const syntheticTrashConditions = {
+    'Tong sampah 3': 'Buruk',
+    'Tong sampah 6': 'Baik',
+    'Tong sampah 11': 'Baik',
+  };
+
+  return withRoadConditions.map((feature) => {
+    const name = feature.properties?.nama;
+    const kondisi = syntheticTrashConditions[name];
+
+    if (feature.properties?.jenis !== 'Tong sampah' || !kondisi) {
+      return feature;
+    }
+
+    return {
+      ...feature,
+      properties: {
+        ...feature.properties,
+        perumahan,
+        kondisi,
+        skor: kondisi === 'Baik' ? 1 : 0,
+        lokasi_blok: feature.properties.lokasi_blok
+          || 'Perumahan Griya Padat Karya 3',
+      },
+    };
+  });
+}
