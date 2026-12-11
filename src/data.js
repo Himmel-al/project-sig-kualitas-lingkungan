@@ -5,6 +5,7 @@ import griyaPadatKaryaData from '../data/griya_padat_karya_3.json';
 import umbanSariPermaiData from '../data/umban_sari_permai.json';
 import { createClient } from '@supabase/supabase-js';
 import { photoByFeature } from './photo-map.js';
+import { applySyntheticRoadConditions } from './synthetic-road-data.js';
 
 const LEGACY_HOUSING_NAME = 'Kuantan Regency';
 
@@ -35,10 +36,13 @@ export async function loadData() {
     };
   });
   const addSettlementName = (features, perumahan) =>
-    features.map((feature) => ({
-      ...feature,
-      properties: { ...feature.properties, perumahan },
-    }));
+    applySyntheticRoadConditions(
+      features.map((feature) => ({
+        ...feature,
+        properties: { ...feature.properties, perumahan },
+      })),
+      perumahan,
+    );
 
   return {
     type: 'FeatureCollection',

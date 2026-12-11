@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { createClient } from '@supabase/supabase-js';
 import { photoByFeature } from '../src/photo-map.js';
+import { applySyntheticRoadConditions } from '../src/synthetic-road-data.js';
 
 function readJson(relativePath) {
   return JSON.parse(readFileSync(new URL(relativePath, import.meta.url), 'utf8'));
@@ -24,10 +25,13 @@ const kuantanFeatures = kuantan.features.map((feature) => {
 });
 
 const addSettlementName = (features, perumahan) =>
-  features.map((feature) => ({
-    ...feature,
-    properties: { ...feature.properties, perumahan },
-  }));
+  applySyntheticRoadConditions(
+    features.map((feature) => ({
+      ...feature,
+      properties: { ...feature.properties, perumahan },
+    })),
+    perumahan,
+  );
 
 const features = [
   ...kuantanFeatures,
