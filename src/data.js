@@ -28,24 +28,27 @@ export async function loadData() {
   const kuantanFeatures = kuantanRegencyData.features.map((feature) => {
     const { jenis, nama } = feature.properties;
     const photo = photoByFeature[`${jenis}|${nama}`];
-    const properties = feature.geometry.type === 'Point'
-      ? { ...feature.properties, perumahan: LEGACY_HOUSING_NAME }
-      : feature.properties;
+    const properties = { ...feature.properties, perumahan: LEGACY_HOUSING_NAME };
     return {
       ...feature,
       properties: photo ? { ...properties, photo } : properties,
     };
   });
+  const addSettlementName = (features, perumahan) =>
+    features.map((feature) => ({
+      ...feature,
+      properties: { ...feature.properties, perumahan },
+    }));
 
   return {
     type: 'FeatureCollection',
     name: 'kualitas_lingkungan_permukiman',
     features: [
       ...kuantanFeatures,
-      ...jondulLamaData.features,
-      ...kembangSariData.features,
-      ...griyaPadatKaryaData.features,
-      ...umbanSariPermaiData.features,
+      ...addSettlementName(jondulLamaData.features, 'Jondul Lama'),
+      ...addSettlementName(kembangSariData.features, 'Kembang Sari'),
+      ...addSettlementName(griyaPadatKaryaData.features, 'Griya Padat Karya 3'),
+      ...addSettlementName(umbanSariPermaiData.features, 'Umban Sari Permai'),
     ],
   };
 }

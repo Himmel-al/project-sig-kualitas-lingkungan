@@ -15,10 +15,7 @@ const umban = readJson('../data/umban_sari_permai.json');
 const kuantanFeatures = kuantan.features.map((feature) => {
   const { jenis, nama } = feature.properties;
   const photo = photoByFeature[`${jenis}|${nama}`];
-  const properties =
-    feature.geometry.type === 'Point'
-      ? { ...feature.properties, perumahan: 'Kuantan Regency' }
-      : feature.properties;
+  const properties = { ...feature.properties, perumahan: 'Kuantan Regency' };
 
   return {
     ...feature,
@@ -26,12 +23,18 @@ const kuantanFeatures = kuantan.features.map((feature) => {
   };
 });
 
+const addSettlementName = (features, perumahan) =>
+  features.map((feature) => ({
+    ...feature,
+    properties: { ...feature.properties, perumahan },
+  }));
+
 const features = [
   ...kuantanFeatures,
-  ...jondul.features,
-  ...kembang.features,
-  ...griya.features,
-  ...umban.features,
+  ...addSettlementName(jondul.features, 'Jondul Lama'),
+  ...addSettlementName(kembang.features, 'Kembang Sari'),
+  ...addSettlementName(griya.features, 'Griya Padat Karya 3'),
+  ...addSettlementName(umban.features, 'Umban Sari Permai'),
 ];
 
 const supabaseUrl =
